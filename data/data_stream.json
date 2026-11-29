@@ -77080,3 +77080,4 @@
 {"ts":"2026-11-29 19:15","dm":-115.0,"return_line_eb101":22.9,"hot_gas":27.0,"liquid_line":6.4,"suction_gas":12.6,"high_pressure":8.7}
 {"ts":"2026-11-29 19:20","cwu_upper":44.3,"dm":-130.0,"liquid_line":6.3}
 {"ts":"2026-11-29 19:25"}
+{"ts":"2026-11-29 19:30","supply_line":22.7,"out_avg":-3.3,"dm":-159.0,"hot_gas":26.0,"liquid_line":5.2,"suction_gas":11.6}
