@@ -76873,3 +76873,4 @@
 {"ts":"2026-11-29 02:01","dm":-42.0,"liquid_line":10.0,"suction_gas":14.6}
 {"ts":"2026-11-29 02:05","return_line":23.0,"bt25_temp":23.0,"dm":-56.0,"hot_gas":29.2,"liquid_line":9.5,"suction_gas":14.1,"evap":-3.9,"high_pressure":9.3}
 {"ts":"2026-11-29 02:10","supply_line":23.1,"dm":-71.0,"liquid_line":8.7,"suction_gas":13.6}
+{"ts":"2026-11-29 02:15","dm":-86.0,"return_line_eb101":22.9,"supply_line_eb101":22.9,"hot_gas":28.2,"liquid_line":7.1,"suction_gas":13.1}
