@@ -77053,3 +77053,4 @@
 {"ts":"2026-11-29 17:01","dm":-143.0,"liquid_line":28.7,"kwh_p_heat":7893.8}
 {"ts":"2026-11-29 17:05","dm":-127.0,"suction_gas":-4.8,"kwh_p_heat":7894.3}
 {"ts":"2026-11-29 17:10","return_line":29.0,"dm":-111.0,"return_line_eb101":29.3,"supply_line_eb101":33.5,"kwh_p_heat":7894.8}
+{"ts":"2026-11-29 17:15","dm":-95.0,"suction_gas":-4.3,"kwh_p_heat":7895.3}
