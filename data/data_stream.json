@@ -76856,3 +76856,4 @@
 {"ts":"2026-11-29 00:35","dm":-74.0,"op_time_total":2243.0,"kwh_p_heat":7844.8,"evap":-9.9}
 {"ts":"2026-11-29 00:40","cwu_upper":43.3,"dm":-59.0,"return_line_eb101":29.4,"kwh_p_heat":7845.3}
 {"ts":"2026-11-29 00:45","dm":-43.0,"kwh_p_heat":7845.8}
+{"ts":"2026-11-29 00:50","return_line":29.0,"dm":-27.0,"hot_gas":68.2,"liquid_line":29.0,"kwh_p_heat":7846.3,"compressor_hz":75.0}
