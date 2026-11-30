@@ -77377,3 +77377,4 @@
 {"ts":"2026-11-30 20:01","supply_line":29.6,"out_avg":-1.6,"dm":-211.0,"hot_gas":63.3,"liquid_line":25.6,"kwh_p_heat":7968.8,"evap":-7.1,"compressor_hz":48.0}
 {"ts":"2026-11-30 20:05"}
 {"ts":"2026-11-30 20:10","dm":-207.0,"return_line_eb101":26.3,"supply_line_eb101":30.5,"op_time_total":2269.0,"compressor_hz":49.0}
+{"ts":"2026-11-30 20:15","outdoor":-0.2,"dm":-202.0,"suction_gas":2.5,"kwh_p_heat":7969.3,"evap":-7.6,"compressor_hz":50.0}
