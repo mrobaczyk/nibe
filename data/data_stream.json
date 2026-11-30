@@ -77313,3 +77313,4 @@
 {"ts":"2026-11-30 14:40","outdoor":0.8,"supply_line":22.9,"out_avg":-2.4,"dm":-54.0,"liquid_line":12.8}
 {"ts":"2026-11-30 14:45","dm":-64.0,"hot_gas":29.2,"liquid_line":12.4,"suction_gas":17.5,"high_pressure":10.5}
 {"ts":"2026-11-30 14:50","dm":-75.0,"liquid_line":12.0}
+{"ts":"2026-11-30 14:55","dm":-86.0,"liquid_line":11.6,"suction_gas":17.0,"evap":0.5}
