@@ -77161,3 +77161,4 @@
 {"ts":"2026-11-30 02:01","dm":-94.0,"liquid_line":29.2,"suction_gas":-6.0,"kwh_p_heat":7921.8,"compressor_hz":81.0}
 {"ts":"2026-11-30 02:05","dm":-77.0,"supply_line_eb101":34.2,"hot_gas":69.8,"suction_gas":-6.1,"kwh_p_heat":7922.3}
 {"ts":"2026-11-30 02:10","dm":-60.0,"return_line_eb101":29.8,"kwh_p_heat":7922.8}
+{"ts":"2026-11-30 02:15","dm":-42.0,"hot_gas":70.4,"kwh_p_heat":7923.3}
