@@ -77267,3 +77267,4 @@
 {"ts":"2026-11-30 10:50","return_line":26.5,"room":22.5,"bt25_temp":26.5,"dm":-210.0,"liquid_line":26.3,"kwh_p_heat":7946.3,"compressor_hz":52.0}
 {"ts":"2026-11-30 10:55","outdoor":-0.2,"supply_line":30.4,"dm":-204.0,"evap":-7.1}
 {"ts":"2026-11-30 11:01","dm":-197.0,"supply_line_eb101":31.1,"kwh_p_heat":7946.8}
+{"ts":"2026-11-30 11:05","room":23.0,"out_avg":-3.2,"dm":-190.0,"suction_gas":2.6,"kwh_p_heat":7947.3,"compressor_hz":51.0}
