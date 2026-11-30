@@ -77330,3 +77330,4 @@
 {"ts":"2026-11-30 16:05","return_line":27.0,"bt25_temp":27.0,"dm":-90.0,"return_line_eb101":27.4,"liquid_line":27.2,"suction_gas":3.4,"kwh_p_heat":7960.8,"evap":-5.9,"pump_speed":65.0}
 {"ts":"2026-11-30 16:10","dm":-80.0,"hot_gas":63.2,"op_time_total":2267.0,"pump_speed":63.0}
 {"ts":"2026-11-30 16:15","dm":-70.0,"kwh_p_heat":7961.3}
+{"ts":"2026-11-30 16:20","dm":-60.0,"liquid_line":26.7,"kwh_p_heat":7961.8,"evap":-6.4}
