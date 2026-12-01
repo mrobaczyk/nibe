@@ -77583,3 +77583,4 @@
 {"ts":"2026-12-01 13:10","bt25_temp":26.0,"dm":-117.0,"supply_line_eb101":30.4,"hot_gas":62.2,"kwh_p_heat":8025.8}
 {"ts":"2026-12-01 13:15","supply_line":29.9,"cwu_upper":43.8,"dm":-111.0,"hot_gas":62.8,"high_pressure":18.0,"compressor_hz":47.0}
 {"ts":"2026-12-01 13:20","dm":-105.0,"hot_gas":63.3,"kwh_p_heat":8026.3}
+{"ts":"2026-12-01 13:25","out_avg":-1.8,"dm":-98.0,"kwh_p_heat":8026.8}
