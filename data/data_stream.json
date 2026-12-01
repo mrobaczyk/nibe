@@ -77618,3 +77618,4 @@
 {"ts":"2026-12-01 16:05","cwu_load":41.2,"dm":-123.0,"hot_gas":28.2,"liquid_line":9.9,"suction_gas":16.1}
 {"ts":"2026-12-01 16:10","supply_line":22.4,"dm":-136.0,"liquid_line":9.2}
 {"ts":"2026-12-01 16:15","cwu_load":40.7,"dm":-150.0,"liquid_line":9.0,"suction_gas":15.6}
+{"ts":"2026-12-01 16:20","dm":-163.0,"liquid_line":8.5}
