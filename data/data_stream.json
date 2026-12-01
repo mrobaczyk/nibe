@@ -77596,3 +77596,4 @@
 {"ts":"2026-12-01 14:15","dm":-23.0}
 {"ts":"2026-12-01 14:20","dm":-15.0,"kwh_p_heat":8030.3}
 {"ts":"2026-12-01 14:25","dm":-7.0,"kwh_p_heat":8030.8,"evap":-6.6}
+{"ts":"2026-12-01 14:31","dm":1.0,"supply_line_eb101":29.9,"suction_gas":2.9,"evap":-6.1,"pump_speed":59.0,"high_pressure":17.0,"compressor_hz":25.0,"priority":10.0}
