@@ -77712,3 +77712,4 @@
 {"ts":"2026-12-01 23:55","outdoor":-2.2,"supply_line":23.2,"return_line":23.0,"bt25_temp":23.0,"dm":-52.0,"hot_gas":30.2,"liquid_line":12.6,"suction_gas":16.8}
 {"ts":"2026-12-02 00:01","dm":-77.0,"liquid_line":11.0,"suction_gas":16.3}
 {"ts":"2026-12-02 00:05"}
+{"ts":"2026-12-02 00:10","cwu_upper":42.3,"dm":-91.0,"hot_gas":29.2,"liquid_line":10.1,"suction_gas":15.8,"high_pressure":9.7}
