@@ -77865,3 +77865,4 @@
 {"ts":"2026-12-02 12:40","supply_line":29.7,"dm":-57.0,"hot_gas":60.0,"liquid_line":26.1,"kwh_p_heat":8097.3,"pump_speed":61.0,"high_pressure":17.7,"compressor_hz":43.0}
 {"ts":"2026-12-02 12:45","dm":-51.0,"return_line_eb101":26.8,"hot_gas":60.6,"evap":-4.9,"compressor_hz":42.0}
 {"ts":"2026-12-02 12:50","dm":-44.0,"supply_line_eb101":30.6,"kwh_p_heat":8097.8}
+{"ts":"2026-12-02 12:55","dm":-37.0,"liquid_line":26.6}
