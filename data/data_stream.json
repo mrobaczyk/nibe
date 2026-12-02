@@ -77890,3 +77890,4 @@
 {"ts":"2026-12-02 14:45","dm":-84.0,"liquid_line":11.0,"suction_gas":16.9}
 {"ts":"2026-12-02 14:50","outdoor":-0.2,"supply_line":22.7,"dm":-95.0,"hot_gas":28.2,"liquid_line":10.5,"suction_gas":16.4}
 {"ts":"2026-12-02 14:55","dm":-107.0,"liquid_line":10.0,"suction_gas":15.9}
+{"ts":"2026-12-02 15:01","dm":-119.0,"return_line_eb101":22.7,"liquid_line":9.5,"high_pressure":9.5}
