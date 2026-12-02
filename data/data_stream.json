@@ -77926,3 +77926,4 @@
 {"ts":"2026-12-02 17:45","return_line":27.5,"bt25_temp":27.5,"dm":-53.0,"hot_gas":67.2,"op_time_total":2302.0,"kwh_p_heat":8109.8}
 {"ts":"2026-12-02 17:50","dm":-43.0,"suction_gas":-2.4,"kwh_p_heat":8110.3,"evap":-7.3,"pump_speed":78.0}
 {"ts":"2026-12-02 17:55","dm":-32.0,"hot_gas":65.0,"suction_gas":-0.1,"kwh_p_heat":8110.8,"evap":-7.8,"high_pressure":18.7,"compressor_hz":61.0}
+{"ts":"2026-12-02 18:01","dm":-21.0,"return_line_eb101":28.2,"hot_gas":66.1}
