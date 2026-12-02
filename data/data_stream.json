@@ -77848,3 +77848,4 @@
 {"ts":"2026-12-02 11:15","outdoor":-0.2,"dm":-174.0,"suction_gas":2.2,"evap":-7.5}
 {"ts":"2026-12-02 11:20","bt25_temp":27.0,"dm":-166.0,"suction_gas":1.7,"kwh_p_heat":8091.8,"evap":-7.0,"compressor_hz":51.0}
 {"ts":"2026-12-02 11:25","dm":-158.0,"hot_gas":64.0,"suction_gas":1.8,"kwh_p_heat":8092.3,"evap":-7.5}
+{"ts":"2026-12-02 11:30","return_line":27.0,"dm":-150.0,"hot_gas":64.5,"suction_gas":2.3,"kwh_p_heat":8092.8,"pump_speed":66.0}
