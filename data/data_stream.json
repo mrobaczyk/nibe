@@ -77868,3 +77868,4 @@
 {"ts":"2026-12-02 12:55","dm":-37.0,"liquid_line":26.6}
 {"ts":"2026-12-02 13:01","return_line":26.5,"out_avg":-2.0,"bt25_temp":26.5,"dm":-29.0,"hot_gas":61.1,"kwh_p_heat":8098.3,"pump_speed":59.0,"compressor_hz":41.0}
 {"ts":"2026-12-02 13:05","dm":-21.0,"op_time_total":2299.0,"kwh_p_heat":8098.8}
+{"ts":"2026-12-02 13:10","dm":-14.0,"liquid_line":26.1,"evap":-5.4,"pump_speed":57.0}
