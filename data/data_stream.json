@@ -77911,3 +77911,4 @@
 {"ts":"2026-12-02 16:31","outdoor":-1.7,"dm":-163.0,"calc_flow":25.3,"pump_speed":71.0,"compressor_hz":56.0}
 {"ts":"2026-12-02 16:35","dm":-155.0,"hot_gas":63.8,"liquid_line":26.9,"suction_gas":0.2,"kwh_p_heat":8104.3,"evap":-7.4}
 {"ts":"2026-12-02 16:40","cwu_upper":47.3,"dm":-146.0,"hot_gas":64.3,"suction_gas":0.7,"kwh_p_heat":8104.8,"evap":-7.9,"compressor_hz":57.0}
+{"ts":"2026-12-02 16:45","dm":-136.0,"hot_gas":66.0,"op_time_total":2301.0,"kwh_p_heat":8105.3,"evap":-8.4}
