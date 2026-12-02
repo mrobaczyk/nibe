@@ -77856,3 +77856,4 @@
 {"ts":"2026-12-02 11:55","out_avg":-2.2,"dm":-108.0,"hot_gas":64.0,"liquid_line":27.2,"kwh_p_heat":8094.3,"compressor_hz":47.0}
 {"ts":"2026-12-02 12:01","outdoor":0.8,"room":23.6,"dm":-99.0,"liquid_line":26.7,"op_time_total":2298.0}
 {"ts":"2026-12-02 12:05","dm":-91.0,"kwh_p_heat":8094.8,"evap":-7.0}
+{"ts":"2026-12-02 12:10","dm":-83.0,"kwh_p_heat":8095.3,"evap":-6.5,"compressor_hz":46.0,"defrosting":1.0}
