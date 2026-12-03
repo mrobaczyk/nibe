@@ -78007,3 +78007,4 @@
 {"ts":"2026-12-03 00:30","dm":-122.0,"hot_gas":28.2,"liquid_line":9.2,"suction_gas":15.6}
 {"ts":"2026-12-03 00:35","cwu_upper":42.3,"out_avg":-1.6,"bt25_temp":22.5,"dm":-135.0,"return_line_eb101":22.6,"supply_line_eb101":22.8,"liquid_line":9.1}
 {"ts":"2026-12-03 00:40","return_line":22.5,"dm":-148.0,"liquid_line":8.3,"suction_gas":15.1}
+{"ts":"2026-12-03 00:45","dm":-161.0,"liquid_line":7.8}
