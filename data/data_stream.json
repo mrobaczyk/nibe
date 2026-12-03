@@ -78003,3 +78003,4 @@
 {"ts":"2026-12-03 00:10","dm":-74.0,"liquid_line":11.4,"suction_gas":17.1}
 {"ts":"2026-12-03 00:15","dm":-85.0,"hot_gas":29.2,"liquid_line":10.7,"suction_gas":16.6}
 {"ts":"2026-12-03 00:20","supply_line":22.8,"dm":-97.0,"liquid_line":10.4}
+{"ts":"2026-12-03 00:25","dm":-110.0,"liquid_line":9.8,"suction_gas":16.1,"high_pressure":9.6}
