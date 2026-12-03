@@ -78250,3 +78250,4 @@
 {"ts":"2026-12-03 21:10","dm":-109.0,"supply_line_eb101":22.4}
 {"ts":"2026-12-03 21:15","dm":-120.0,"hot_gas":27.2,"liquid_line":5.0,"evap":4.1}
 {"ts":"2026-12-03 21:20","supply_line":22.2,"dm":-132.0,"return_line_eb101":22.2,"liquid_line":5.5}
+{"ts":"2026-12-03 21:25","dm":-144.0,"return_line_eb101":22.7,"liquid_line":5.1,"suction_gas":15.0}
