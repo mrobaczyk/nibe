@@ -78178,3 +78178,4 @@
 {"ts":"2026-12-03 14:45","return_line":24.5,"out_avg":0.1,"return_line_eb101":24.8,"hot_gas":56.3,"kwh_p_heat":8166.8,"evap":-3.7}
 {"ts":"2026-12-03 14:50","supply_line":28.2,"cwu_load":38.7,"bt25_temp":24.5,"dm":-210.0,"hot_gas":56.9}
 {"ts":"2026-12-03 14:55","dm":-208.0,"supply_line_eb101":29.0,"hot_gas":58.0,"kwh_p_heat":8167.3,"pump_speed":48.0}
+{"ts":"2026-12-03 15:01","dm":-206.0,"kwh_p_heat":8167.8}
