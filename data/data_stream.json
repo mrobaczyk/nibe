@@ -78277,3 +78277,4 @@
 {"ts":"2026-12-03 23:25","dm":-234.0,"kwh_p_heat":8187.8}
 {"ts":"2026-12-03 23:30","dm":-231.0,"return_line_eb101":25.7,"hot_gas":60.0,"suction_gas":4.5}
 {"ts":"2026-12-03 23:35","outdoor":1.8,"dm":-227.0,"liquid_line":25.2,"suction_gas":3.0,"kwh_p_heat":8188.3,"evap":-5.8}
+{"ts":"2026-12-03 23:40","cwu_upper":40.8,"dm":-224.0,"hot_gas":60.6,"suction_gas":-1.9,"evap":-7.8,"pump_speed":51.0,"low_pressure":5.3}
