@@ -78162,3 +78162,4 @@
 {"ts":"2026-12-03 13:25","cwu_load":39.7,"dm":-222.0}
 {"ts":"2026-12-03 13:30","calc_flow":24.3,"return_line_eb101":24.8,"kwh_p_heat":8162.8}
 {"ts":"2026-12-03 13:35","supply_line":28.2,"return_line":24.5,"supply_line_eb101":28.8,"hot_gas":56.3,"liquid_line":24.6}
+{"ts":"2026-12-03 13:40","bt25_temp":24.5,"dm":-220.0,"kwh_p_heat":8163.3}
