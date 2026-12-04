@@ -78570,3 +78570,4 @@
 {"ts":"2026-12-04 23:20","cwu_upper":52.8,"dm":-52.0,"liquid_line":16.8,"suction_gas":18.3}
 {"ts":"2026-12-04 23:25","dm":-62.0,"liquid_line":15.3,"high_pressure":11.5}
 {"ts":"2026-12-04 23:30","dm":-72.0,"hot_gas":28.2,"liquid_line":14.6,"suction_gas":17.8,"evap":2.8}
+{"ts":"2026-12-04 23:35","dm":-82.0,"liquid_line":14.1,"suction_gas":17.3,"evap":2.3}
