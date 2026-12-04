@@ -78400,3 +78400,4 @@
 {"ts":"2026-12-04 09:10","dm":-108.0,"liquid_line":12.1}
 {"ts":"2026-12-04 09:15","outdoor":1.8,"cwu_upper":45.8,"dm":-120.0,"hot_gas":28.2,"liquid_line":11.3,"suction_gas":16.6}
 {"ts":"2026-12-04 09:20","out_avg":1.2,"dm":-132.0,"liquid_line":10.6,"suction_gas":16.1,"high_pressure":10.0}
+{"ts":"2026-12-04 09:25","dm":-145.0,"liquid_line":10.1}
