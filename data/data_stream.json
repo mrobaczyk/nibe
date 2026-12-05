@@ -78687,3 +78687,4 @@
 {"ts":"2026-12-05 09:05","dm":-143.0,"hot_gas":28.2,"liquid_line":9.7}
 {"ts":"2026-12-05 09:10","outdoor":1.8,"cwu_load":39.2,"dm":-156.0,"return_line_eb101":22.3,"liquid_line":9.2}
 {"ts":"2026-12-05 09:15","cwu_load":38.2,"dm":-169.0,"suction_gas":15.8}
+{"ts":"2026-12-05 09:20","cwu_load":37.7,"dm":-182.0,"liquid_line":8.5,"starts":2332.0,"pump_speed":60.0,"high_pressure":11.2,"compressor_hz":10.0,"priority":30.0}
