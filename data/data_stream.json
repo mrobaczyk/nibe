@@ -78855,3 +78855,4 @@
 {"ts":"2026-12-05 23:05","dm":-170.0,"return_line_eb101":26.5,"hot_gas":63.9,"liquid_line":26.8,"suction_gas":-3.9,"evap":-13.0,"pump_speed":70.0,"low_pressure":4.7}
 {"ts":"2026-12-05 23:10","return_line":26.5,"dm":-164.0,"return_line_eb101":27.0,"hot_gas":67.6,"liquid_line":26.3,"suction_gas":-4.5,"kwh_p_heat":8327.3,"evap":-15.0,"pump_speed":62.0,"low_pressure":3.7}
 {"ts":"2026-12-05 23:15","out_avg":0.7,"dm":-158.0,"return_line_eb101":26.5,"hot_gas":69.3,"liquid_line":26.8,"suction_gas":-10.3,"kwh_p_heat":8327.8,"evap":-17.5,"pump_speed":54.0}
+{"ts":"2026-12-05 23:20","supply_line":29.2,"dm":-153.0,"supply_line_eb101":23.7,"hot_gas":64.7,"liquid_line":0.9,"suction_gas":18.7,"evap":-6.4,"pump_speed":65.0,"high_pressure":7.6,"low_pressure":6.9,"compressor_hz":25.0,"defrosting":1.0}
