@@ -79672,3 +79672,4 @@
 {"ts":"2026-12-08 19:25","dm":-229.0,"return_line_eb101":25.9,"kwh_p_heat":8530.3}
 {"ts":"2026-12-08 19:30","return_line":25.5,"dm":-227.0,"liquid_line":25.5,"suction_gas":3.8,"kwh_p_heat":8530.8,"evap":-5.9}
 {"ts":"2026-12-08 19:35","bt25_temp":25.5,"dm":-224.0,"supply_line_eb101":30.0}
+{"ts":"2026-12-08 19:40","dm":-221.0,"kwh_p_heat":8531.3,"compressor_hz":45.0}
