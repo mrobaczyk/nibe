@@ -79658,3 +79658,4 @@
 {"ts":"2026-12-08 18:15","room":22.4,"dm":-157.0,"liquid_line":8.6}
 {"ts":"2026-12-08 18:20","supply_line":22.2,"room":22.5,"dm":-169.0,"liquid_line":8.3}
 {"ts":"2026-12-08 18:25","dm":-183.0,"calc_flow":24.8,"liquid_line":7.8,"pump_speed":60.0,"high_pressure":9.0,"priority":30.0}
+{"ts":"2026-12-08 18:30","outdoor":0.8,"supply_line":24.2,"dm":-196.0,"supply_line_eb101":26.0,"hot_gas":38.8,"liquid_line":24.5,"suction_gas":2.3,"starts":2425.0,"evap":-3.1,"pump_speed":50.0,"high_pressure":15.2,"low_pressure":5.0,"compressor_hz":41.0}
