@@ -79561,3 +79561,4 @@
 {"ts":"2026-12-08 10:10","dm":-202.0,"hot_gas":54.6,"kwh_p_heat":8508.8,"pump_speed":38.0}
 {"ts":"2026-12-08 10:15","outdoor":5.3,"dm":-201.0,"return_line_eb101":24.6,"op_time_total":2410.0,"pump_speed":40.0}
 {"ts":"2026-12-08 10:20","cwu_load":42.2,"dm":-199.0,"kwh_p_heat":8509.3,"pump_speed":37.0}
+{"ts":"2026-12-08 10:25","cwu_load":39.7,"dm":-196.0,"return_line_eb101":25.1,"liquid_line":25.8}
