@@ -79608,3 +79608,4 @@
 {"ts":"2026-12-08 14:05","dm":-132.0,"return_line_eb101":24.9,"hot_gas":53.1,"pump_speed":31.0}
 {"ts":"2026-12-08 14:10","outdoor":4.8,"dm":-130.0,"hot_gas":54.1,"evap":-1.7,"pump_speed":32.0,"compressor_hz":27.0}
 {"ts":"2026-12-08 14:15","dm":-128.0,"kwh_p_heat":8519.8}
+{"ts":"2026-12-08 14:20","out_avg":2.0,"dm":-126.0,"hot_gas":54.6,"op_time_total":2414.0,"pump_speed":34.0}
