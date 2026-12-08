@@ -79677,3 +79677,4 @@
 {"ts":"2026-12-08 19:50","dm":-213.0}
 {"ts":"2026-12-08 19:55","out_avg":1.9,"dm":-210.0,"hot_gas":61.6,"suction_gas":3.3,"kwh_p_heat":8532.3,"evap":-6.4}
 {"ts":"2026-12-08 20:01","dm":-206.0,"hot_gas":62.1,"suction_gas":2.8,"evap":-6.9,"compressor_hz":45.0}
+{"ts":"2026-12-08 20:05","outdoor":0.3,"dm":-202.0,"suction_gas":1.8,"op_time_total":2418.0,"kwh_p_heat":8532.8,"evap":-7.4}
