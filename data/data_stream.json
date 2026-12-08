@@ -79535,3 +79535,4 @@
 {"ts":"2026-12-08 08:01","dm":-166.0,"liquid_line":8.9,"evap":2.5}
 {"ts":"2026-12-08 08:05","outdoor":3.3,"dm":-178.0,"liquid_line":8.3,"suction_gas":15.6}
 {"ts":"2026-12-08 08:10","supply_line":24.5,"dm":-190.0,"supply_line_eb101":26.4,"hot_gas":47.8,"liquid_line":24.3,"suction_gas":5.5,"starts":2421.0,"op_time_total":2408.0,"kwh_p_heat":8502.8,"evap":-1.4,"pump_speed":59.0,"high_pressure":15.7,"low_pressure":6.1,"compressor_hz":35.0,"priority":30.0}
+{"ts":"2026-12-08 08:15","supply_line":26.0,"dm":-200.0,"return_line_eb101":23.1,"supply_line_eb101":26.9,"hot_gas":46.3,"suction_gas":4.1,"evap":0.1,"pump_speed":57.0}
