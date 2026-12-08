@@ -79531,3 +79531,4 @@
 {"ts":"2026-12-08 07:40","dm":-117.0,"hot_gas":28.1,"liquid_line":10.1,"suction_gas":16.6}
 {"ts":"2026-12-08 07:45","cwu_load":43.7,"out_avg":0.6,"dm":-129.0,"liquid_line":9.6,"high_pressure":9.6}
 {"ts":"2026-12-08 07:50","cwu_upper":46.3,"dm":-141.0,"liquid_line":9.0,"suction_gas":16.1}
+{"ts":"2026-12-08 07:55","dm":-153.0,"supply_line_eb101":22.4,"liquid_line":9.5,"evap":2.0,"low_pressure":7.1}
