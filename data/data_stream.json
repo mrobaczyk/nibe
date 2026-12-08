@@ -79578,3 +79578,4 @@
 {"ts":"2026-12-08 11:35","dm":-196.0,"liquid_line":25.3,"kwh_p_heat":8512.8,"pump_speed":36.0}
 {"ts":"2026-12-08 11:40","out_avg":1.4,"dm":-194.0,"return_line_eb101":24.9,"liquid_line":25.8,"pump_speed":33.0}
 {"ts":"2026-12-08 11:45","dm":-193.0,"supply_line_eb101":28.9,"kwh_p_heat":8513.3}
+{"ts":"2026-12-08 11:50","dm":-192.0,"pump_speed":35.0}
