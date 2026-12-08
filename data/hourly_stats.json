@@ -6660,4 +6660,4 @@
 {"ts":"2026-12-08 19:00","starts":0,"work_h_heat":1.0,"work_h_cwu":0,"kwh_p_heat":4.0,"kwh_p_cwu":0,"kwh_c_heat":1.426,"kwh_c_cwu":0.0,"cop_heat":2.81,"cop_cwu":0,"out_avg":0.8}
 {"ts":"2026-12-08 20:00","starts":1,"work_h_heat":1.0,"work_h_cwu":0,"kwh_p_heat":3.5,"kwh_p_cwu":0,"kwh_c_heat":1.461,"kwh_c_cwu":0.0,"cop_heat":2.4,"cop_cwu":0,"out_avg":0.2}
 {"ts":"2026-12-08 21:00","starts":1,"work_h_heat":1.0,"work_h_cwu":0,"kwh_p_heat":4.0,"kwh_p_cwu":0,"kwh_c_heat":1.57,"kwh_c_cwu":0.0,"cop_heat":2.55,"cop_cwu":0,"out_avg":-0.2}
-{"ts":"2026-12-08 22:00","starts":0,"work_h_heat":1.0,"work_h_cwu":0,"kwh_p_heat":2.5,"kwh_p_cwu":0,"kwh_c_heat":0.912,"kwh_c_cwu":0.0,"cop_heat":2.74,"cop_cwu":0,"out_avg":-0.2}
+{"ts":"2026-12-08 22:00","starts":0,"work_h_heat":1.0,"work_h_cwu":0,"kwh_p_heat":3.0,"kwh_p_cwu":0,"kwh_c_heat":1.043,"kwh_c_cwu":0.0,"cop_heat":2.88,"cop_cwu":0,"out_avg":-0.2}
