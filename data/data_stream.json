@@ -79657,3 +79657,4 @@
 {"ts":"2026-12-08 18:10","dm":-144.0,"liquid_line":8.8,"suction_gas":12.5}
 {"ts":"2026-12-08 18:15","room":22.4,"dm":-157.0,"liquid_line":8.6}
 {"ts":"2026-12-08 18:20","supply_line":22.2,"room":22.5,"dm":-169.0,"liquid_line":8.3}
+{"ts":"2026-12-08 18:25","dm":-183.0,"calc_flow":24.8,"liquid_line":7.8,"pump_speed":60.0,"high_pressure":9.0,"priority":30.0}
