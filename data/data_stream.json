@@ -80189,3 +80189,4 @@
 {"ts":"2026-12-10 14:31","out_avg":2.2,"dm":-168.0,"supply_line_eb101":28.5,"liquid_line":25.0,"kwh_p_heat":8660.3}
 {"ts":"2026-12-10 14:35","dm":-166.0,"return_line_eb101":24.4,"pump_speed":34.0}
 {"ts":"2026-12-10 14:40","dm":-164.0,"supply_line_eb101":29.0,"op_time_total":2454.0,"kwh_p_heat":8660.8,"pump_speed":37.0}
+{"ts":"2026-12-10 14:45","return_line":24.5,"dm":-162.0,"return_line_eb101":24.9}
