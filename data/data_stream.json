@@ -80140,3 +80140,4 @@
 {"ts":"2026-12-10 10:25","supply_line":28.2,"cwu_load":39.2,"out_avg":1.2,"dm":-229.0,"liquid_line":24.7}
 {"ts":"2026-12-10 10:30","outdoor":5.3,"dm":-228.0,"kwh_p_heat":8649.3,"pump_speed":38.0}
 {"ts":"2026-12-10 10:35","dm":-227.0,"op_time_total":2450.0}
+{"ts":"2026-12-10 10:40","dm":-226.0,"suction_gas":8.6,"kwh_p_heat":8649.8,"pump_speed":41.0}
