@@ -80293,3 +80293,4 @@
 {"ts":"2026-12-10 23:15","cwu_upper":42.3,"dm":-203.0,"suction_gas":9.7,"kwh_p_heat":8677.8}
 {"ts":"2026-12-10 23:20","dm":-201.0,"pump_speed":38.0}
 {"ts":"2026-12-10 23:25","dm":-199.0,"return_line_eb101":25.0,"liquid_line":25.0,"kwh_p_heat":8678.3,"evap":3.0,"pump_speed":35.0,"compressor_hz":25.0}
+{"ts":"2026-12-10 23:30","dm":-197.0,"return_line_eb101":24.9,"evap":3.5}
