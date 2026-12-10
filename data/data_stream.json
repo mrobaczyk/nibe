@@ -80099,3 +80099,4 @@
 {"ts":"2026-12-10 07:01","room":23.0,"dm":-31.0,"hot_gas":60.0,"liquid_line":25.5,"compressor_hz":41.0}
 {"ts":"2026-12-10 07:05","room":22.5,"dm":-25.0,"supply_line_eb101":29.8,"kwh_p_heat":8644.8}
 {"ts":"2026-12-10 07:10","dm":-19.0,"suction_gas":5.0,"evap":-4.6,"pump_speed":58.0,"compressor_hz":40.0}
+{"ts":"2026-12-10 07:15","outdoor":2.3,"dm":-13.0,"liquid_line":26.0,"suction_gas":4.7,"kwh_p_heat":8645.3,"evap":-6.1,"pump_speed":54.0,"low_pressure":5.6}
