@@ -80187,3 +80187,4 @@
 {"ts":"2026-12-10 14:20","dm":-172.0,"kwh_p_heat":8659.8,"pump_speed":35.0}
 {"ts":"2026-12-10 14:25","cwu_load":36.2,"dm":-170.0,"supply_line_eb101":29.0,"compressor_hz":27.0}
 {"ts":"2026-12-10 14:31","out_avg":2.2,"dm":-168.0,"supply_line_eb101":28.5,"liquid_line":25.0,"kwh_p_heat":8660.3}
+{"ts":"2026-12-10 14:35","dm":-166.0,"return_line_eb101":24.4,"pump_speed":34.0}
