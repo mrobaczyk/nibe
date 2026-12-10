@@ -80111,3 +80111,4 @@
 {"ts":"2026-12-10 08:01","supply_line":23.2,"cwu_upper":46.8,"bt25_temp":23.0,"dm":-23.0,"return_line_eb101":23.3,"hot_gas":30.2,"liquid_line":7.2,"suction_gas":17.5,"evap":5.6}
 {"ts":"2026-12-10 08:05"}
 {"ts":"2026-12-10 08:10","outdoor":3.3,"return_line":23.0,"dm":-40.0,"supply_line_eb101":23.1,"liquid_line":7.1,"evap":5.1,"high_pressure":8.9,"low_pressure":8.9}
+{"ts":"2026-12-10 08:15"}
