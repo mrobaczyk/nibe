@@ -80141,3 +80141,4 @@
 {"ts":"2026-12-10 10:30","outdoor":5.3,"dm":-228.0,"kwh_p_heat":8649.3,"pump_speed":38.0}
 {"ts":"2026-12-10 10:35","dm":-227.0,"op_time_total":2450.0}
 {"ts":"2026-12-10 10:40","dm":-226.0,"suction_gas":8.6,"kwh_p_heat":8649.8,"pump_speed":41.0}
+{"ts":"2026-12-10 10:45","dm":-224.0,"liquid_line":25.2,"evap":-0.7,"pump_speed":40.0,"low_pressure":6.7,"compressor_hz":28.0}
