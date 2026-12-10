@@ -80169,3 +80169,4 @@
 {"ts":"2026-12-10 12:50","out_avg":1.8,"bt25_temp":24.0,"dm":-201.0,"hot_gas":50.0,"liquid_line":25.0,"evap":1.8,"pump_speed":34.0}
 {"ts":"2026-12-10 12:55","supply_line":27.7,"supply_line_eb101":28.5,"hot_gas":51.0,"suction_gas":9.0,"evap":0.2}
 {"ts":"2026-12-10 13:01","room":22.3,"dm":-200.0,"kwh_p_heat":8656.3}
+{"ts":"2026-12-10 13:05","dm":-199.0,"hot_gas":51.5,"evap":2.3}
