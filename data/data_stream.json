@@ -80147,3 +80147,4 @@
 {"ts":"2026-12-10 11:01","dm":-220.0,"kwh_p_heat":8650.8,"pump_speed":40.0}
 {"ts":"2026-12-10 11:05","outdoor":5.8,"cwu_upper":44.8,"dm":-218.0,"liquid_line":25.7,"evap":-0.7,"pump_speed":37.0,"compressor_hz":27.0}
 {"ts":"2026-12-10 11:10","dm":-216.0,"liquid_line":25.2,"kwh_p_heat":8651.3,"pump_speed":35.0}
+{"ts":"2026-12-10 11:15","out_avg":1.4,"dm":-214.0,"liquid_line":25.7,"evap":-1.2}
