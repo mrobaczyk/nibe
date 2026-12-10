@@ -80192,3 +80192,4 @@
 {"ts":"2026-12-10 14:45","return_line":24.5,"dm":-162.0,"return_line_eb101":24.9}
 {"ts":"2026-12-10 14:50","cwu_upper":42.8,"cwu_load":35.7,"dm":-160.0,"supply_line_eb101":28.5,"kwh_p_heat":8661.3}
 {"ts":"2026-12-10 14:55","cwu_load":35.2,"bt25_temp":24.5,"dm":-158.0,"pump_speed":35.0}
+{"ts":"2026-12-10 15:01","dm":-155.0,"supply_line_eb101":29.0,"kwh_p_heat":8661.8,"pump_speed":37.0}
