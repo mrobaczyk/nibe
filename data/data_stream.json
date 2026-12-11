@@ -80402,3 +80402,4 @@
 {"ts":"2026-12-11 08:20","dm":-69.0,"return_line_eb101":22.8,"liquid_line":12.3,"high_pressure":10.4}
 {"ts":"2026-12-11 08:25","cwu_upper":46.8,"dm":-80.0,"liquid_line":11.9,"suction_gas":16.8}
 {"ts":"2026-12-11 08:30","bt25_temp":22.5,"dm":-91.0,"hot_gas":29.2,"liquid_line":10.9}
+{"ts":"2026-12-11 08:35","return_line":22.5,"dm":-103.0,"liquid_line":10.3,"suction_gas":16.3}
