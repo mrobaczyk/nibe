@@ -80302,3 +80302,4 @@
 {"ts":"2026-12-11 00:01","cwu_upper":41.8,"supply_line_eb101":28.2,"hot_gas":43.2,"liquid_line":25.1,"suction_gas":7.9,"op_time_total":2461.0,"pump_speed":43.0}
 {"ts":"2026-12-11 00:05","dm":-185.0,"hot_gas":46.3,"liquid_line":26.1,"suction_gas":9.4,"kwh_p_heat":8680.3,"evap":2.4,"pump_speed":35.0}
 {"ts":"2026-12-11 00:10","dm":-183.0,"supply_line_eb101":28.7,"hot_gas":48.4,"liquid_line":24.5,"evap":3.4,"pump_speed":34.0}
+{"ts":"2026-12-11 00:15","out_avg":3.7,"dm":-181.0,"supply_line_eb101":28.2,"hot_gas":51.0,"pump_speed":33.0}
