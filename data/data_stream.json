@@ -80407,3 +80407,4 @@
 {"ts":"2026-12-11 08:45","cwu_load":43.2,"dm":-128.0,"return_line_eb101":22.3,"supply_line_eb101":22.5,"hot_gas":28.2,"liquid_line":9.4,"suction_gas":15.8,"evap":0.6}
 {"ts":"2026-12-11 08:50","room":22.5,"dm":-141.0,"liquid_line":9.0,"high_pressure":9.4}
 {"ts":"2026-12-11 08:55","dm":-155.0,"liquid_line":8.5,"suction_gas":15.3}
+{"ts":"2026-12-11 09:01","dm":-168.0,"liquid_line":8.0}
