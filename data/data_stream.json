@@ -80313,3 +80313,4 @@
 {"ts":"2026-12-11 00:55"}
 {"ts":"2026-12-11 01:01","dm":-159.0,"return_line_eb101":24.4,"liquid_line":24.9,"suction_gas":9.4,"op_time_total":2462.0,"kwh_p_heat":8682.8,"evap":0.4}
 {"ts":"2026-12-11 01:05"}
+{"ts":"2026-12-11 01:10","outdoor":6.3,"supply_line":28.2,"dm":-153.0,"return_line_eb101":24.9,"supply_line_eb101":28.3,"liquid_line":25.4,"suction_gas":8.4,"evap":-0.6,"pump_speed":33.0}
