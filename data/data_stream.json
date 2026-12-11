@@ -80350,3 +80350,4 @@
 {"ts":"2026-12-11 04:01","dm":-75.0,"hot_gas":60.6,"kwh_p_heat":8692.3,"pump_speed":61.0}
 {"ts":"2026-12-11 04:05","dm":-70.0,"hot_gas":61.1,"suction_gas":2.4,"op_time_total":2465.0,"evap":-6.5}
 {"ts":"2026-12-11 04:10","dm":-65.0,"calc_flow":24.8,"return_line_eb101":26.3,"liquid_line":25.8,"suction_gas":-2.0,"kwh_p_heat":8692.8,"evap":-9.0,"pump_speed":59.0,"low_pressure":5.0}
+{"ts":"2026-12-11 04:15","supply_line":24.7,"return_line":26.0,"dm":-60.0,"supply_line_eb101":23.5,"hot_gas":52.3,"liquid_line":8.5,"suction_gas":21.4,"kwh_p_heat":8693.3,"evap":18.7,"pump_speed":65.0,"high_pressure":11.5,"low_pressure":9.4,"compressor_hz":0.0}
