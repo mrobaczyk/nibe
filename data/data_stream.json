@@ -80311,3 +80311,4 @@
 {"ts":"2026-12-11 00:45","cwu_upper":41.3,"out_avg":3.8,"dm":-166.0,"hot_gas":53.1,"evap":2.9,"pump_speed":34.0}
 {"ts":"2026-12-11 00:50","dm":-164.0,"return_line_eb101":24.9,"supply_line_eb101":28.8,"kwh_p_heat":8682.3,"pump_speed":36.0}
 {"ts":"2026-12-11 00:55"}
+{"ts":"2026-12-11 01:01","dm":-159.0,"return_line_eb101":24.4,"liquid_line":24.9,"suction_gas":9.4,"op_time_total":2462.0,"kwh_p_heat":8682.8,"evap":0.4}
