@@ -80404,3 +80404,4 @@
 {"ts":"2026-12-11 08:30","bt25_temp":22.5,"dm":-91.0,"hot_gas":29.2,"liquid_line":10.9}
 {"ts":"2026-12-11 08:35","return_line":22.5,"dm":-103.0,"liquid_line":10.3,"suction_gas":16.3}
 {"ts":"2026-12-11 08:40","supply_line":22.5,"cwu_load":43.7,"dm":-115.0,"liquid_line":9.8}
+{"ts":"2026-12-11 08:45","cwu_load":43.2,"dm":-128.0,"return_line_eb101":22.3,"supply_line_eb101":22.5,"hot_gas":28.2,"liquid_line":9.4,"suction_gas":15.8,"evap":0.6}
