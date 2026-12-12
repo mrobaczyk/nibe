@@ -80724,3 +80724,4 @@
 {"ts":"2026-12-12 11:15","cwu_upper":38.3,"dm":-92.0,"return_line_eb101":26.0,"hot_gas":60.0}
 {"ts":"2026-12-12 11:20","dm":-87.0,"hot_gas":60.6,"kwh_p_heat":8776.8}
 {"ts":"2026-12-12 11:25","supply_line":29.5,"dm":-82.0,"return_line_eb101":26.5,"supply_line_eb101":30.3,"hot_gas":61.1,"kwh_p_heat":8777.3,"high_pressure":17.8}
+{"ts":"2026-12-12 11:30","return_line":26.0,"bt25_temp":26.0,"dm":-76.0,"hot_gas":61.7}
