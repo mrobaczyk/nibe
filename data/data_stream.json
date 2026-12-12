@@ -80641,3 +80641,4 @@
 {"ts":"2026-12-12 04:20","dm":-135.0,"liquid_line":26.3,"suction_gas":2.9,"kwh_p_heat":8756.8}
 {"ts":"2026-12-12 04:25","dm":-128.0,"kwh_p_heat":8757.3,"evap":-6.9}
 {"ts":"2026-12-12 04:30","dm":-122.0,"return_line_eb101":26.9,"hot_gas":63.3,"suction_gas":2.4,"kwh_p_heat":8757.8,"low_pressure":5.1}
+{"ts":"2026-12-12 04:35","dm":-115.0,"return_line_eb101":26.4,"suction_gas":1.4,"evap":-7.4}
