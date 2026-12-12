@@ -80754,3 +80754,4 @@
 {"ts":"2026-12-12 13:45","room":22.5,"dm":-62.0,"liquid_line":18.0,"suction_gas":19.3}
 {"ts":"2026-12-12 13:50","supply_line":22.9,"dm":-72.0,"return_line_eb101":22.8,"hot_gas":33.2,"liquid_line":17.0,"suction_gas":18.8}
 {"ts":"2026-12-12 13:55","dm":-82.0,"hot_gas":32.2,"liquid_line":16.5,"high_pressure":11.8}
+{"ts":"2026-12-12 14:01","dm":-93.0,"liquid_line":15.4,"suction_gas":17.8}
