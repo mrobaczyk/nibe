@@ -80604,3 +80604,4 @@
 {"ts":"2026-12-12 01:15"}
 {"ts":"2026-12-12 01:20","return_line":22.5,"bt25_temp":22.5,"dm":-116.0,"hot_gas":32.2,"liquid_line":14.0,"suction_gas":18.1}
 {"ts":"2026-12-12 01:25"}
+{"ts":"2026-12-12 01:30","dm":-142.0,"hot_gas":31.2,"liquid_line":12.0,"suction_gas":17.1,"high_pressure":10.6}
