@@ -80869,3 +80869,4 @@
 {"ts":"2026-12-12 23:20","bt25_temp":22.5,"dm":-140.0,"supply_line_eb101":22.7,"liquid_line":9.7,"suction_gas":14.9}
 {"ts":"2026-12-12 23:25","supply_line":22.6,"return_line":22.5,"cwu_upper":43.8,"dm":-154.0,"return_line_eb101":22.7,"liquid_line":9.2}
 {"ts":"2026-12-12 23:30","dm":-168.0,"liquid_line":8.6,"suction_gas":14.4}
+{"ts":"2026-12-12 23:35"}
