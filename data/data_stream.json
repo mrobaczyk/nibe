@@ -80864,3 +80864,4 @@
 {"ts":"2026-12-12 22:55","out_avg":0.4,"dm":-74.0,"liquid_line":13.0,"suction_gas":16.9}
 {"ts":"2026-12-12 23:01","dm":-87.0,"liquid_line":12.2,"suction_gas":16.4}
 {"ts":"2026-12-12 23:05","dm":-100.0,"hot_gas":29.2,"liquid_line":11.2,"suction_gas":15.9}
+{"ts":"2026-12-12 23:10","dm":-113.0,"liquid_line":11.1}
