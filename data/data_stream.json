@@ -80880,3 +80880,4 @@
 {"ts":"2026-12-13 00:15","supply_line":29.6,"out_avg":0.3,"dm":-226.0,"hot_gas":63.9,"liquid_line":25.6,"kwh_p_heat":8811.3}
 {"ts":"2026-12-13 00:20"}
 {"ts":"2026-12-13 00:25","return_line":26.0,"bt25_temp":26.0,"dm":-219.0,"return_line_eb101":26.7,"supply_line_eb101":30.5,"hot_gas":64.4,"kwh_p_heat":8812.3}
+{"ts":"2026-12-13 00:30","dm":-215.0,"return_line_eb101":26.2,"liquid_line":26.1}
