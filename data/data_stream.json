@@ -80997,3 +80997,4 @@
 {"ts":"2026-12-13 10:01","dm":-125.0,"liquid_line":8.3,"suction_gas":15.6}
 {"ts":"2026-12-13 10:05","cwu_load":40.2,"dm":-139.0,"hot_gas":28.2,"high_pressure":9.0}
 {"ts":"2026-12-13 10:10","cwu_upper":44.8,"cwu_load":39.7,"bt25_temp":22.5,"dm":-153.0,"liquid_line":7.8,"suction_gas":15.1}
+{"ts":"2026-12-13 10:15","outdoor":-0.7,"supply_line":22.6,"dm":-167.0,"liquid_line":7.1}
