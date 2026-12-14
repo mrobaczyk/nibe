@@ -81379,3 +81379,4 @@
 {"ts":"2026-12-14 17:55","dm":-129.0,"supply_line_eb101":22.5,"hot_gas":28.2,"liquid_line":8.3,"suction_gas":14.1}
 {"ts":"2026-12-14 18:01","cwu_load":40.7,"dm":-145.0,"liquid_line":7.8,"suction_gas":13.6}
 {"ts":"2026-12-14 18:05","cwu_load":37.2,"dm":-161.0,"liquid_line":6.8}
+{"ts":"2026-12-14 18:10","outdoor":-3.7,"cwu_upper":46.3,"cwu_load":36.7,"dm":-178.0,"hot_gas":27.2,"liquid_line":6.3,"suction_gas":13.1}
