@@ -81336,3 +81336,4 @@
 {"ts":"2026-12-14 14:20","cwu_load":31.2,"dm":-114.0,"supply_line_eb101":30.4,"kwh_p_heat":8933.3,"evap":-7.8,"compressor_hz":52.0}
 {"ts":"2026-12-14 14:25","cwu_load":30.7,"dm":-108.0,"return_line_eb101":27.0}
 {"ts":"2026-12-14 14:31","dm":-101.0,"suction_gas":2.0,"kwh_p_heat":8933.8}
+{"ts":"2026-12-14 14:35","dm":-94.0,"supply_line_eb101":30.9,"kwh_p_heat":8934.3}
