@@ -81215,3 +81215,4 @@
 {"ts":"2026-12-14 04:15","dm":-106.0,"supply_line_eb101":22.8,"liquid_line":9.2,"suction_gas":14.6}
 {"ts":"2026-12-14 04:20","out_avg":-1.6,"dm":-121.0,"hot_gas":28.2,"liquid_line":8.4,"evap":-1.6}
 {"ts":"2026-12-14 04:25","return_line":22.5,"bt25_temp":22.5,"dm":-136.0,"liquid_line":8.0,"suction_gas":14.1}
+{"ts":"2026-12-14 04:30","dm":-150.0,"liquid_line":7.0,"suction_gas":13.6}
