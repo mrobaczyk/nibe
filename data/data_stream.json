@@ -81598,3 +81598,4 @@
 {"ts":"2026-12-15 12:15","dm":-55.0,"calc_flow":24.8,"supply_line_eb101":22.9,"liquid_line":14.4}
 {"ts":"2026-12-15 12:20","dm":-65.0,"hot_gas":30.2,"liquid_line":13.9,"suction_gas":17.9}
 {"ts":"2026-12-15 12:25","out_avg":-1.9,"dm":-76.0,"liquid_line":13.4,"high_pressure":10.7}
+{"ts":"2026-12-15 12:30","bt25_temp":22.5,"dm":-87.0,"liquid_line":12.9}
