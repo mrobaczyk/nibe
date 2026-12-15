@@ -81602,3 +81602,4 @@
 {"ts":"2026-12-15 12:35","return_line":22.5,"dm":-99.0,"return_line_eb101":22.6,"hot_gas":29.2,"liquid_line":11.9,"suction_gas":17.4}
 {"ts":"2026-12-15 12:40","supply_line":22.5,"dm":-110.0,"liquid_line":11.7}
 {"ts":"2026-12-15 12:45","dm":-122.0,"liquid_line":11.2,"suction_gas":16.9}
+{"ts":"2026-12-15 12:50","dm":-135.0,"hot_gas":28.2,"liquid_line":10.9}
