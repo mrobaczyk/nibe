@@ -81655,3 +81655,4 @@
 {"ts":"2026-12-15 17:00","out_avg":-1.0,"dm":-132.0,"hot_gas":58.4,"kwh_p_heat":9019.3,"evap":-1.7,"compressor_hz":35.0}
 {"ts":"2026-12-15 17:05","outdoor":3.8,"dm":-127.0,"liquid_line":25.1,"pump_speed":51.0,"compressor_hz":34.0}
 {"ts":"2026-12-15 17:10","cwu_upper":47.3,"dm":-122.0,"hot_gas":57.3,"kwh_p_heat":9019.8,"evap":-1.2,"pump_speed":49.0,"compressor_hz":33.0}
+{"ts":"2026-12-15 17:15","dm":-118.0,"pump_speed":45.0,"compressor_hz":32.0}
