@@ -81883,3 +81883,4 @@
 {"ts":"2026-12-16 11:40","hot_gas":48.4}
 {"ts":"2026-12-16 11:45","out_avg":4.4,"hot_gas":50.0,"suction_gas":10.0,"kwh_p_heat":9058.3,"evap":4.4,"pump_speed":33.0}
 {"ts":"2026-12-16 11:50","cwu_upper":39.8,"supply_line_eb101":28.1,"hot_gas":51.0,"liquid_line":24.2}
+{"ts":"2026-12-16 11:55","kwh_p_heat":9058.8}
