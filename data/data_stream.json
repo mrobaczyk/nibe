@@ -81875,3 +81875,4 @@
 {"ts":"2026-12-16 11:00","kwh_p_heat":9056.3,"evap":3.3}
 {"ts":"2026-12-16 11:05","pump_speed":34.0}
 {"ts":"2026-12-16 11:10","pump_speed":36.0}
+{"ts":"2026-12-16 11:15","supply_line":23.0,"cwu_upper":40.8,"out_avg":4.3,"supply_line_eb101":23.8,"hot_gas":43.2,"liquid_line":20.7,"suction_gas":22.4,"starts":2580.0,"kwh_p_heat":9056.8,"evap":22.2,"pump_speed":65.0,"high_pressure":11.7,"low_pressure":9.9,"compressor_hz":27.0}
