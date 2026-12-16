@@ -81842,3 +81842,4 @@
 {"ts":"2026-12-16 08:35","cwu_upper":45.8,"cwu_load":21.2,"out_avg":3.7,"dm":-106.0,"return_line_eb101":22.0,"supply_line_eb101":22.6,"liquid_line":13.2}
 {"ts":"2026-12-16 08:40","cwu_load":20.7,"dm":-116.0,"return_line_eb101":22.4,"supply_line_eb101":22.0,"liquid_line":13.1,"suction_gas":20.6}
 {"ts":"2026-12-16 08:45","cwu_upper":45.3,"dm":-126.0,"return_line_eb101":21.9,"hot_gas":29.2}
+{"ts":"2026-12-16 08:50","dm":-136.0,"return_line_eb101":22.3,"supply_line_eb101":22.5,"liquid_line":12.9,"high_pressure":10.6}
