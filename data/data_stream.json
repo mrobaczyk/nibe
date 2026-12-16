@@ -81839,3 +81839,4 @@
 {"ts":"2026-12-16 08:20","cwu_upper":46.3,"cwu_load":41.7,"dm":-80.0}
 {"ts":"2026-12-16 08:25","supply_line":22.0,"cwu_load":31.7,"dm":-89.0,"return_line_eb101":22.5,"liquid_line":13.7,"suction_gas":21.1}
 {"ts":"2026-12-16 08:30","cwu_load":24.2,"dm":-97.0}
+{"ts":"2026-12-16 08:35","cwu_upper":45.8,"cwu_load":21.2,"out_avg":3.7,"dm":-106.0,"return_line_eb101":22.0,"supply_line_eb101":22.6,"liquid_line":13.2}
