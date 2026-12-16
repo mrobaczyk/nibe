@@ -82018,3 +82018,4 @@
 {"ts":"2026-12-16 22:55","dm":-154.0,"liquid_line":25.0,"kwh_p_heat":9086.8,"evap":1.2,"pump_speed":35.0,"compressor_hz":27.0}
 {"ts":"2026-12-16 23:00","hot_gas":54.1,"evap":-1.0}
 {"ts":"2026-12-16 23:05","dm":-152.0,"evap":0.0}
+{"ts":"2026-12-16 23:10","outdoor":4.8,"cwu_upper":40.8,"liquid_line":25.5,"suction_gas":8.1,"kwh_p_heat":9087.3,"evap":-1.1}
