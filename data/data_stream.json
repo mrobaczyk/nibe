@@ -81857,3 +81857,4 @@
 {"ts":"2026-12-16 09:50","cwu_upper":43.3,"out_avg":4.0,"dm":-217.0,"return_line_eb101":23.8,"supply_line_eb101":27.8,"hot_gas":51.0,"suction_gas":9.9}
 {"ts":"2026-12-16 09:55","dm":-218.0,"liquid_line":23.2,"kwh_p_heat":9053.3}
 {"ts":"2026-12-16 10:00","dm":-220.0,"liquid_line":23.7}
+{"ts":"2026-12-16 10:05","cwu_upper":42.8,"dm":-222.0,"kwh_p_heat":9053.8}
