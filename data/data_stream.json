@@ -82198,3 +82198,4 @@
 {"ts":"2026-12-17 13:55","liquid_line":25.3,"op_time_total":2587.0,"kwh_p_heat":9132.8}
 {"ts":"2026-12-17 14:00","cwu_load":36.7}
 {"ts":"2026-12-17 14:05","cwu_load":31.2,"liquid_line":25.1,"kwh_p_heat":9133.3,"pump_speed":35.0,"compressor_hz":27.0}
+{"ts":"2026-12-17 14:10","outdoor":5.3,"supply_line":22.2,"cwu_load":23.7,"supply_line_eb101":24.1,"hot_gas":46.9,"liquid_line":20.2,"suction_gas":22.4,"evap":23.7,"pump_speed":65.0,"high_pressure":14.7,"low_pressure":9.9,"compressor_hz":0.0}
