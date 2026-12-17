@@ -82077,3 +82077,4 @@
 {"ts":"2026-12-17 03:50"}
 {"ts":"2026-12-17 03:55","cwu_upper":36.8,"dm":-71.0,"hot_gas":57.5,"kwh_p_heat":9102.8,"pump_speed":57.0}
 {"ts":"2026-12-17 04:00","supply_line":29.1,"out_avg":4.7,"dm":-65.0,"return_line_eb101":25.9,"supply_line_eb101":29.8,"hot_gas":59.5,"liquid_line":25.2,"kwh_p_heat":9103.3,"pump_speed":53.0}
+{"ts":"2026-12-17 04:05"}
