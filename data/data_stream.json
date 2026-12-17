@@ -82169,3 +82169,4 @@
 {"ts":"2026-12-17 11:30","outdoor":4.8,"dm":-36.0,"calc_flow":24.3,"hot_gas":52.6,"liquid_line":24.3,"suction_gas":7.9,"kwh_p_heat":9126.3,"evap":0.8,"pump_speed":41.0}
 {"ts":"2026-12-17 11:35","out_avg":3.8,"dm":-37.0,"hot_gas":54.1,"evap":0.3}
 {"ts":"2026-12-17 11:40","kwh_p_heat":9126.8,"evap":-1.2,"compressor_hz":29.0}
+{"ts":"2026-12-17 11:45"}
