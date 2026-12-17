@@ -82186,3 +82186,4 @@
 {"ts":"2026-12-17 12:55","op_time_total":2586.0,"kwh_p_heat":9130.3,"pump_speed":34.0}
 {"ts":"2026-12-17 13:00","dm":-7.0,"pump_speed":36.0}
 {"ts":"2026-12-17 13:05","cwu_upper":43.3,"dm":-6.0,"liquid_line":25.8,"kwh_p_heat":9130.8,"pump_speed":33.0,"compressor_hz":25.0}
+{"ts":"2026-12-17 13:10","dm":-5.0,"hot_gas":53.5,"liquid_line":25.3,"pump_speed":35.0}
