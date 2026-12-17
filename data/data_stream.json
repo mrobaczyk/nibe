@@ -82268,3 +82268,4 @@
 {"ts":"2026-12-17 19:50","supply_line":28.2,"bt25_temp":24.5,"dm":-272.0,"hot_gas":58.2,"liquid_line":24.5,"op_time_total":2591.0,"kwh_p_heat":9144.3,"compressor_hz":37.0}
 {"ts":"2026-12-17 19:55","dm":-271.0,"supply_line_eb101":29.1}
 {"ts":"2026-12-17 20:00","dm":-270.0,"hot_gas":58.7,"kwh_p_heat":9144.8}
+{"ts":"2026-12-17 20:05","dm":-269.0,"kwh_p_heat":9145.3,"pump_speed":51.0}
