@@ -82455,3 +82455,4 @@
 {"ts":"2026-12-18 11:20","kwh_p_heat":9192.3,"evap":-2.3,"compressor_hz":30.0}
 {"ts":"2026-12-18 11:25","dm":-61.0,"hot_gas":55.8,"evap":-1.8}
 {"ts":"2026-12-18 11:30","hot_gas":55.3,"liquid_line":24.5,"kwh_p_heat":9192.8,"evap":-2.3}
+{"ts":"2026-12-18 11:35","dm":-60.0,"return_line_eb101":24.3,"liquid_line":25.0,"suction_gas":7.6}
