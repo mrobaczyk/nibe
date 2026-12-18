@@ -82590,3 +82590,4 @@
 {"ts":"2026-12-18 22:35","cwu_upper":43.8,"liquid_line":25.3,"suction_gas":6.1,"kwh_p_heat":9220.8}
 {"ts":"2026-12-18 22:40","suction_gas":5.6,"evap":-4.1}
 {"ts":"2026-12-18 22:45","liquid_line":25.8,"suction_gas":5.1,"kwh_p_heat":9221.3,"pump_speed":41.0,"compressor_hz":34.0}
+{"ts":"2026-12-18 22:50","suction_gas":2.1,"op_time_total":2615.0,"evap":-5.7}
