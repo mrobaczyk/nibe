@@ -82458,3 +82458,4 @@
 {"ts":"2026-12-18 11:35","dm":-60.0,"return_line_eb101":24.3,"liquid_line":25.0,"suction_gas":7.6}
 {"ts":"2026-12-18 11:40","out_avg":3.6,"kwh_p_heat":9193.3}
 {"ts":"2026-12-18 11:45","return_line_eb101":24.8,"supply_line_eb101":28.2}
+{"ts":"2026-12-18 11:50","room":23.0,"dm":-59.0,"supply_line_eb101":28.7,"kwh_p_heat":9193.8}
