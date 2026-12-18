@@ -82425,3 +82425,4 @@
 {"ts":"2026-12-18 09:00","bt25_temp":24.5,"op_time_total":2603.0,"kwh_p_heat":9185.3,"pump_speed":45.0}
 {"ts":"2026-12-18 09:05","dm":-43.0,"supply_line_eb101":28.5,"pump_speed":44.0}
 {"ts":"2026-12-18 09:10","supply_line_eb101":29.0,"kwh_p_heat":9185.8,"pump_speed":45.0}
+{"ts":"2026-12-18 09:15","dm":-42.0,"supply_line_eb101":28.5,"liquid_line":24.7,"pump_speed":47.0}
