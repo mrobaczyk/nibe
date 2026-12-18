@@ -82452,3 +82452,4 @@
 {"ts":"2026-12-18 11:05","hot_gas":56.3}
 {"ts":"2026-12-18 11:10","outdoor":4.8,"cwu_upper":44.8,"return_line_eb101":24.3,"liquid_line":24.6,"kwh_p_heat":9191.8}
 {"ts":"2026-12-18 11:15","cwu_load":40.2,"return_line_eb101":24.8}
+{"ts":"2026-12-18 11:20","kwh_p_heat":9192.3,"evap":-2.3,"compressor_hz":30.0}
