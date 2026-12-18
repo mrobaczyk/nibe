@@ -82373,3 +82373,4 @@
 {"ts":"2026-12-18 04:35","return_line":23.5,"bt25_temp":23.5,"dm":2.0,"hot_gas":34.4,"liquid_line":20.1}
 {"ts":"2026-12-18 04:40","supply_line":23.7,"dm":-3.0,"hot_gas":33.2,"liquid_line":19.6,"evap":1.0,"high_pressure":13.0}
 {"ts":"2026-12-18 04:45","return_line":23.0,"bt25_temp":23.0,"dm":-10.0,"return_line_eb101":23.3,"supply_line_eb101":23.4,"hot_gas":32.2,"liquid_line":18.5}
+{"ts":"2026-12-18 04:50"}
