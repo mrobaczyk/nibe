@@ -82478,3 +82478,4 @@
 {"ts":"2026-12-18 13:15","dm":-67.0,"supply_line_eb101":27.8,"hot_gas":49.5,"liquid_line":24.0,"evap":1.8,"pump_speed":36.0}
 {"ts":"2026-12-18 13:20","room":22.5,"dm":-69.0,"hot_gas":51.5,"liquid_line":24.5,"kwh_p_heat":9198.3}
 {"ts":"2026-12-18 13:25","supply_line":27.4,"cwu_upper":43.8,"dm":-70.0,"hot_gas":52.6,"evap":1.3}
+{"ts":"2026-12-18 13:30","out_avg":3.8,"dm":-72.0,"evap":-0.8}
