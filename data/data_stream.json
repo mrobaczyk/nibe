@@ -82584,3 +82584,4 @@
 {"ts":"2026-12-18 22:05","supply_line_eb101":28.8,"liquid_line":24.3,"kwh_p_heat":9219.3,"pump_speed":43.0}
 {"ts":"2026-12-18 22:10","outdoor":3.8,"dm":-283.0}
 {"ts":"2026-12-18 22:15","supply_line":28.2,"dm":-284.0,"liquid_line":24.8,"kwh_p_heat":9219.8,"pump_speed":41.0,"compressor_hz":33.0}
+{"ts":"2026-12-18 22:20","hot_gas":56.9,"evap":-3.6}
