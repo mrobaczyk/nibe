@@ -82515,3 +82515,4 @@
 {"ts":"2026-12-18 16:20","supply_line":28.2,"cwu_upper":47.3,"dm":-26.0,"hot_gas":54.1,"liquid_line":24.3,"kwh_p_heat":9207.3,"pump_speed":41.0}
 {"ts":"2026-12-18 16:25","dm":-23.0,"hot_gas":54.6,"suction_gas":7.2,"evap":-2.5,"pump_speed":40.0}
 {"ts":"2026-12-18 16:30","dm":-22.0,"hot_gas":55.7,"kwh_p_heat":9207.8,"evap":-1.0}
+{"ts":"2026-12-18 16:35","outdoor":4.3,"dm":-21.0,"evap":-1.5}
