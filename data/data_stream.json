@@ -82465,3 +82465,4 @@
 {"ts":"2026-12-18 12:10","dm":-57.0,"kwh_p_heat":9194.8,"evap":-1.8}
 {"ts":"2026-12-18 12:15","return_line_eb101":24.3,"supply_line_eb101":28.7,"liquid_line":25.5}
 {"ts":"2026-12-18 12:20","kwh_p_heat":9195.3}
+{"ts":"2026-12-18 12:25","cwu_upper":44.3,"room":23.0,"dm":-56.0,"supply_line_eb101":28.2,"hot_gas":54.3,"pump_speed":37.0,"compressor_hz":28.0}
