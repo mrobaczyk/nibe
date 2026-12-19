@@ -82778,3 +82778,4 @@
 {"ts":"2026-12-19 14:20","room":23.0,"liquid_line":23.9}
 {"ts":"2026-12-19 14:25","room":22.5,"dm":-210.0,"liquid_line":24.5,"op_time_total":2630.0,"kwh_p_heat":9275.8,"pump_speed":40.0}
 {"ts":"2026-12-19 14:30","pump_speed":43.0}
+{"ts":"2026-12-19 14:35","outdoor":4.3,"out_avg":2.8,"dm":-209.0,"kwh_p_heat":9276.3,"evap":-2.1,"pump_speed":40.0}
