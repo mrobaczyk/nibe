@@ -82861,3 +82861,4 @@
 {"ts":"2026-12-19 21:15","cwu_upper":35.8,"dm":-160.0,"kwh_p_heat":9295.8}
 {"ts":"2026-12-19 21:20","room":22.5,"dm":-156.0,"suction_gas":5.1,"evap":-4.2}
 {"ts":"2026-12-19 21:25","dm":-153.0,"liquid_line":25.5,"suction_gas":3.6,"kwh_p_heat":9296.3,"evap":-5.2}
+{"ts":"2026-12-19 21:30","outdoor":2.8,"dm":-149.0,"liquid_line":26.5,"suction_gas":3.2,"op_time_total":2637.0,"evap":-7.7,"low_pressure":5.4}
