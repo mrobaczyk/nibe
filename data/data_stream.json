@@ -83171,3 +83171,4 @@
 {"ts":"2026-12-20 23:35","dm":-70.0,"hot_gas":30.2,"liquid_line":13.9}
 {"ts":"2026-12-20 23:40","dm":-80.0,"liquid_line":13.5,"suction_gas":20.4}
 {"ts":"2026-12-20 23:45","bt25_temp":22.0,"dm":-89.0,"supply_line_eb101":22.3,"liquid_line":13.6}
+{"ts":"2026-12-20 23:50","return_line":22.0,"dm":-98.0,"return_line_eb101":22.5,"liquid_line":13.1}
