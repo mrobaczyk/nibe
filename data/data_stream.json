@@ -83148,3 +83148,4 @@
 {"ts":"2026-12-20 21:20","dm":-27.0,"return_line_eb101":24.9,"evap":2.6}
 {"ts":"2026-12-20 21:25","cwu_load":41.7,"dm":-25.0,"kwh_p_heat":9361.8,"evap":0.3,"pump_speed":34.0,"compressor_hz":25.0}
 {"ts":"2026-12-20 21:30","cwu_load":41.2,"dm":-23.0,"return_line_eb101":24.4,"liquid_line":25.3,"evap":1.4}
+{"ts":"2026-12-20 21:35","dm":-21.0,"liquid_line":24.8,"kwh_p_heat":9362.3,"evap":0.3}
