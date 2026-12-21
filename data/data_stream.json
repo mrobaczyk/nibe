@@ -83357,3 +83357,4 @@
 {"ts":"2026-12-21 14:30","dm":-226.0,"supply_line_eb101":28.8,"pump_speed":36.0}
 {"ts":"2026-12-21 14:35","dm":-224.0,"return_line_eb101":24.4,"op_time_total":2671.0,"kwh_p_heat":9397.1,"evap":0.5,"pump_speed":34.0}
 {"ts":"2026-12-21 14:40","dm":-222.0}
+{"ts":"2026-12-21 14:45","dm":-220.0,"return_line_eb101":24.9,"liquid_line":24.8,"kwh_p_heat":9397.6,"evap":0.0}
