@@ -83178,3 +83178,4 @@
 {"ts":"2026-12-21 00:10","dm":-137.0,"return_line_eb101":22.0,"suction_gas":19.9}
 {"ts":"2026-12-21 00:15","cwu_upper":43.3,"cwu_load":40.7,"out_avg":4.2,"dm":-147.0,"return_line_eb101":22.5,"liquid_line":11.6,"evap":7.8}
 {"ts":"2026-12-21 00:20","dm":-157.0,"return_line_eb101":22.0,"liquid_line":11.5}
+{"ts":"2026-12-21 00:25","dm":-168.0,"liquid_line":11.0,"suction_gas":19.4}
