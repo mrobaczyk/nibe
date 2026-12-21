@@ -83453,3 +83453,4 @@
 {"ts":"2026-12-21 22:30","cwu_upper":42.6,"dm":-105.0,"liquid_line":15.8}
 {"ts":"2026-12-21 22:35","dm":-115.0,"hot_gas":33.2,"liquid_line":15.3,"suction_gas":21.8}
 {"ts":"2026-12-21 22:40","dm":-124.0,"liquid_line":14.3,"suction_gas":21.3}
+{"ts":"2026-12-21 22:45","dm":-134.0,"return_line_eb101":22.6,"liquid_line":13.8,"high_pressure":11.0}
