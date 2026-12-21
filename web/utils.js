@@ -147,7 +147,8 @@ export const Utils = {
             if (!daily[dateKey]) {
                 daily[dateKey] = {
                     ts: dateKey,
-                    starts: 0, work_h_heat: 0, work_h_cwu: 0,
+                    starts: 0, starts_normal: 0, starts_defrost: 0, starts_restart: 0, starts_unknown: 0,
+                    work_h_heat: 0, work_h_cwu: 0,
                     kwh_p_heat: 0, kwh_p_cwu: 0,
                     kwh_c_heat: 0, kwh_c_cwu: 0,
                     outdoor_sum: 0, count: 0
@@ -156,6 +157,10 @@ export const Utils = {
 
             // Agregacja danych
             daily[dateKey].starts += Number(h.starts || 0);
+            daily[dateKey].starts_normal += Number(h.starts_normal || 0);
+            daily[dateKey].starts_defrost += Number(h.starts_defrost || 0);
+            daily[dateKey].starts_restart += Number(h.starts_restart || 0);
+            daily[dateKey].starts_unknown += Number(h.starts_unknown || 0);
             daily[dateKey].work_h_heat += Number(h.work_h_heat || 0);
             daily[dateKey].work_h_cwu += Number(h.work_h_cwu || 0);
             daily[dateKey].kwh_p_heat += Number(h.kwh_p_heat || 0);
@@ -196,13 +201,18 @@ export const Utils = {
                 months[mKey] = {
                     ts: mKey,
                     prodH: 0, consH: 0, prodC: 0, consC: 0,
-                    starts: 0, whH: 0, whC: 0, tempSum: 0, count: 0
+                    starts: 0, starts_normal: 0, starts_defrost: 0, starts_restart: 0, starts_unknown: 0,
+                    whH: 0, whC: 0, tempSum: 0, count: 0
                 };
             }
 
             const cHeating = Number(d.kwh_c_heat || 0);
             const cCWU = Number(d.kwh_c_cwu || 0);
             months[mKey].starts += Number(d.starts || 0);
+            months[mKey].starts_normal += Number(d.starts_normal || 0);
+            months[mKey].starts_defrost += Number(d.starts_defrost || 0);
+            months[mKey].starts_restart += Number(d.starts_restart || 0);
+            months[mKey].starts_unknown += Number(d.starts_unknown || 0);
             months[mKey].whH += Number(d.work_h_heat || 0);
             months[mKey].whC += Number(d.work_h_cwu || 0);
 
@@ -232,6 +242,10 @@ export const Utils = {
                 kwh_p_cwu: Number(m.prodC.toFixed(1)),
                 kwh_c_cwu: Number(m.consC.toFixed(1)),
                 starts: m.starts,
+                starts_normal: m.starts_normal,
+                starts_defrost: m.starts_defrost,
+                starts_restart: m.starts_restart,
+                starts_unknown: m.starts_unknown,
                 work_h_heat: Number(m.whH.toFixed(1)),
                 work_h_cwu: Number(m.whC.toFixed(1)),
                 cop_heat: Number(copH.toFixed(2)),

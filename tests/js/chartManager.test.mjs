@@ -96,6 +96,18 @@ test('draw wyłącza i przywraca etykiety słupków podczas aktualizacji wykresu
     assert.equal(chart.options.plugins.datalabels.display(ctx), true);
 });
 
+test('draw pokazuje legendę startów i zachowuje jej stan po odświeżeniu', () => {
+    const mgr = new ChartManager();
+    const { datasets, rawData } = drawArgs();
+    mgr.draw('c-x', 'Starty', datasets, { rawData, type: 'bar', showLegend: true });
+    const chart = mgr.charts['c-x'];
+    assert.equal(chart.options.plugins.legend.display, true);
+
+    mgr.toggleLegend('c-x');
+    mgr.draw('c-x', 'Starty', datasets, { rawData, type: 'bar', showLegend: true });
+    assert.equal(chart.options.plugins.legend.display, false);
+});
+
 test('draw pokazuje etykiety dla maksymalnie 30 pozycji wykresu słupkowego', () => {
     const mgr = new ChartManager();
     const datasets = [

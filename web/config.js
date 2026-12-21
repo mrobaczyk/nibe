@@ -345,8 +345,13 @@ export const CONFIG = {
             id: 'c-daily-starts',
             kpiId: 'starts',
             title: () => `STARTY SPRĘŻARKI`,
+            stacked: true,
+            showLegend: true,
             datasets: [
-                { l: 'Starty', k: 'starts', c: '#10b981', t: 'bar', p: 0 }
+                { l: 'Starty CO / CWU', k: 'starts_normal', c: '#3b82f6', t: 'bar', p: 0 },
+                { l: 'Defrosty', k: 'starts_defrost', c: '#fbbf24', t: 'bar', p: 0 },
+                { l: 'Restarty technologiczne', k: 'starts_restart', c: '#14b8a6', t: 'bar', p: 0 },
+                { l: 'Nieustalone', k: 'starts_unknown', c: '#94a3b8', t: 'bar', p: 0 }
             ]
         },
         {

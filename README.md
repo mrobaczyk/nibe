@@ -91,8 +91,10 @@ Frontend korzysta z `data/data_stream.json` i `data/hourly_stats.json`. Aktualiz
 
 Klasyfikacja defrostów i restartów technologicznych jest częściowo szacowana na podstawie flagi `defrosting`, temperatur oraz czasu pracy sprężarki między próbkami; brak flagi nie wyklucza defrostu. Po trzech godzinach szacowanej pracy od poprzedniego restartu nieoflagowane zdarzenie jest traktowane jako restart technologiczny.
 
+Wykres „Starty sprężarki” dzieli sumy godzinowe na normalne starty CO/CWU, defrosty, restarty technologiczne i nieustalone. Podział wykorzystuje dostępne próbki i powyższą klasyfikację, więc jest szacunkowy; starty bez wystarczających danych lub z niespójnego przedziału są nieustalone. Suma kategorii pozostaje zgodna ze statystykami godzinowymi.
+
 Workflow dopisuje rekordy do plików JSONL i przechowuje stan strumienia w `data/ingest_state.json`, a checkpoint statystyk godzinowych w `data/hourly_state.json`. Skrypt `python scripts/repair_and_rebuild.py` wyrównuje timestampy do siatki 5-minutowej, uzupełnia krótkie luki poprzednim pomiarem (limit jest ustawiony w skrypcie) i przebudowuje `data_stream.json` oraz statystyki godzinowe. Większe przerwy rozpoczynają nowy segment siatki czasu.
 
 Historia rzadko zmienianej konfiguracji pompy (dwa harmonogramy CWU, progi start/stop CWU, `start_gm_level`, `filter_time`) jest zapisywana w `data/config_history.json` przez ręczny workflow `.github/workflows/nibe_scan.yml` (`scripts/scan_nibe.py`, lista parametrów w `scripts/config_history.py`). Pierwszy wpis to pełny punkt bazowy (jego timestamp został cofnięty do początku danych, zakładając niezmienioną konfigurację), kolejne zawierają tylko zmienione parametry; czasy są w UTC. `start_gm_level` i `filter_time` nie są już zapisywane co 5 minut - frontend dokleja je do próbek z historii konfiguracji. Comfort mode w harmonogramach: 0 = Oszczędny, 1 = Normalny, 2 = Luksusowy, -1 = wyłączony.
 
-Wykresy można włączać i wyłączać kafelkami KPI; wybór jest zapisywany w przeglądarce. Wykresy tworzą się dopiero w pobliżu widoku, a dla zakresów powyżej miesiąca wykresy liniowe są ukrywane.
+Wykresy można włączać i wyłączać kafelkami KPI; wybór jest zapisywany w przeglądarce. Wykresy tworzą się dopiero w pobliżu widoku, a dla zakresów miesięcznych i `90d` wykresy liniowe są ukrywane.

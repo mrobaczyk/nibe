@@ -6,7 +6,7 @@ import { ChartController } from './chartController.js';
 import { fetchDashboardData } from './dataLoader.js';
 import { setConfigHistory, applyConfigToSamples } from './cwuMode.js';
 import { computeNextOffset } from './rangeNavigation.js';
-import { prepareHistoryData } from './historyData.js';
+import { buildStartBreakdown, prepareHistoryData } from './historyData.js';
 import { buildKpis } from './kpiModel.js';
 import { setupFilterScroll } from './filterScroll.js';
 import { openParameterEditorDialog, submitParameterUpdate } from './parameterEditor.js';
@@ -89,6 +89,7 @@ class App {
             this.state.hourlyData = hourlyData;
             this.state.rawData = applyConfigToSamples(fillMissingData(rawJson));
             this.state.processedData = processRawData(this.state.rawData);
+            this.startBreakdown = buildStartBreakdown(this.state.processedData);
             TemplateManager.hideLoadError();
             return true;
         } catch (e) {
@@ -307,7 +308,7 @@ class App {
         let historyData;
         const getHistoryData = () => {
             if (!historyData) {
-                historyData = prepareHistoryData(this.state.hourlyData, activeFrame, stats.displayStart, stats.displayEnd);
+                historyData = prepareHistoryData(this.state.hourlyData, activeFrame, stats.displayStart, stats.displayEnd, this.startBreakdown);
             }
             return historyData;
         };

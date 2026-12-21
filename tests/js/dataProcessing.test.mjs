@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { CONFIG } from '../../web/config.js';
+import { buildStartBreakdown } from '../../web/historyData.js';
 import {
     setPowerModel,
     estimatePower,
@@ -217,6 +218,9 @@ test('processRawData does not classify an early defrost flag and restart as two 
     assert.equal(processed[10].workState.isOilReturn, false);
     assert.equal(processed[11].workState.isDefrost, false);
     assert.equal(processed[11].workState.isOilReturn, false);
+    assert.deepEqual(buildStartBreakdown(processed).get(Date.UTC(2026, 10, 5, 18)), {
+        starts_normal: 0, starts_defrost: 1, starts_restart: 0
+    });
 });
 
 test('getWorkState requires the manual timing conditions before inferring defrost without the flag', () => {

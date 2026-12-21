@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { Utils } from '../../web/utils.js';
 import { CONFIG } from '../../web/config.js';
 import { computeNextOffset } from '../../web/rangeNavigation.js';
-import { prepareHistoryData } from '../../web/historyData.js';
+import { buildStartBreakdown, prepareHistoryData } from '../../web/historyData.js';
 import { parseFlexibleJSON } from '../../web/dataLoader.js';
 
 test('parseTs traktuje surowe znaczniki jako UTC i przepuszcza Date, liczby i ISO', () => {
@@ -112,6 +112,53 @@ test('prepareHistoryData agreguje wg ramki czasowej i sortuje', () => {
     const hourlyRes = prepareHistoryData(hourly, '24h', from, to);
     assert.equal(hourlyRes.length, 3);
     assert.ok(hourlyRes[0].ts instanceof Date);
+});
+
+test('podział startów zachowuje sumy godzinowe i agreguje je do dni i miesięcy', () => {
+    const sample = (minute, starts, compressor_hz, workState = {}) => ({
+        ts: new Date(Date.UTC(2026, 0, 15, 12, minute)).toISOString(),
+        starts, compressor_hz, workState
+    });
+    const samples = [
+        sample(0, 0, 0),
+        sample(5, 1, 35, { isCO: true }),
+        sample(10, 1, 35),
+        sample(15, 2, 35, { isDefrost: true }),
+        sample(20, 2, 35),
+        sample(25, 3, 35, { isOilReturn: true }),
+        sample(30, 3, 35),
+        sample(35, 3, 0, { isDefrost: true }),
+        sample(40, 4, 35, { isCO: true }),
+        sample(45, 4, 0),
+        sample(50, 6, 35),
+        sample(65, 7, 35, { isOilReturn: true })
+    ];
+    const hourly = [
+        { ts: '2026-01-15 12:00', starts: 6 },
+        { ts: '2026-01-15 13:00', starts: 1 },
+        { ts: '2026-01-15 14:00', starts: 2 }
+    ];
+    const breakdown = buildStartBreakdown(samples);
+    const from = new Date('2026-01-15T00:00:00Z');
+    const to = new Date('2026-01-15T23:59:59Z');
+    const counts = d => [d.starts, d.starts_normal, d.starts_defrost, d.starts_restart, d.starts_unknown];
+
+    const hours = prepareHistoryData(hourly, '24h', from, to, breakdown);
+    assert.deepEqual(hours.map(counts), [[6, 1, 2, 1, 2], [1, 0, 0, 0, 1], [2, 0, 0, 0, 2]]);
+    for (const frame of ['7d', '3m']) {
+        const result = prepareHistoryData(hourly, frame, from, to, breakdown);
+        assert.deepEqual(counts(result[0]), [9, 1, 2, 1, 5], frame);
+    }
+});
+
+test('niespójność liczników przypisuje całą godzinę do nieustalonych startów', () => {
+    const ts = Date.UTC(2026, 0, 15, 12);
+    const breakdown = new Map([[ts, { starts_normal: 1, starts_defrost: 1, starts_restart: 0 }]]);
+    const [hour] = prepareHistoryData(
+        [{ ts: '2026-01-15 12:00', starts: 1 }], '24h',
+        new Date(ts), new Date(ts + 3600000), breakdown
+    );
+    assert.deepEqual([hour.starts_normal, hour.starts_defrost, hour.starts_restart, hour.starts_unknown], [0, 0, 0, 1]);
 });
 
 test('parseFlexibleJSON pomija uszkodzone linie i zwraca [] dla złej tablicy', () => {
