@@ -83216,3 +83216,4 @@
 {"ts":"2026-12-21 03:30","outdoor":5.7,"dm":-263.0,"return_line_eb101":23.9,"hot_gas":49.5,"liquid_line":23.8,"kwh_p_heat":9368.1,"evap":2.3}
 {"ts":"2026-12-21 03:35","dm":-267.0,"hot_gas":51.5,"suction_gas":8.5,"evap":1.8}
 {"ts":"2026-12-21 03:40","supply_line":27.3,"bt25_temp":23.4,"dm":-270.0,"hot_gas":52.6}
+{"ts":"2026-12-21 03:50","outdoor":5.7,"supply_line":27.3,"return_line":23.5,"cwu_upper":42.1,"cwu_load":40.7,"room":22.5,"out_avg":6.1,"bt25_temp":23.4,"dm":-276.0,"calc_flow":23.9,"cwu_setpoint":-32768.0,"return_line_eb101":23.9,"supply_line_eb101":28.1,"hot_gas":53.1,"liquid_line":23.8,"suction_gas":8.5,"starts":2659.0,"op_time_total":2660.0,"op_time_cwu":376.0,"kwh_p_cwu":2163.7,"kwh_p_heat":9368.6,"evap":0.7,"pump_speed":36.0,"high_pressure":16.2,"low_pressure":6.7,"compressor_hz":27.0,"defrosting":0.0,"heat_curve":2.0,"heat_offset":0.0,"hot_water_demand":1.0,"hot_water_boost":0.0,"priority":30.0,"temp_lux":0.0}
