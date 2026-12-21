@@ -82,13 +82,13 @@ export function getPluginsConfig(title, isBar, unit, type, onLegendToggle, showD
             }
         },
         tooltip: getTooltipConfig(unit, type),
-        datalabels: showDataLabels ? getDatalabelsConfig(isBar) : false,
+        datalabels: getDatalabelsConfig(isBar, showDataLabels),
     };
 }
 
-export function getDatalabelsConfig(isBar) {
+export function getDatalabelsConfig(isBar, showDataLabels = true) {
     return {
-        display: (ctx) => {
+        display: showDataLabels ? (ctx) => {
             const isBarLabel = ctx.dataset.type === 'bar' || ctx.chart.config.type === 'bar';
             const isWorkZone = ctx.dataset.yAxisID === 'y-work';
             if (isBarLabel && !isWorkZone) {
@@ -96,7 +96,7 @@ export function getDatalabelsConfig(isBar) {
                 return val > 0;
             }
             return false;
-        },
+        } : false,
         align: isBar ? 'center' : 'right',
         anchor: isBar ? 'center' : 'end',
         offset: isBar ? 0 : 10,

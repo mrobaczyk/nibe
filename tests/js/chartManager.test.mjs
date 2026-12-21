@@ -89,7 +89,7 @@ test('draw wyłącza i przywraca etykiety słupków podczas aktualizacji wykresu
 
     mgr.draw('c-x', 'Słupek', datasets, { rawData, type: 'bar', showDataLabels: false });
     const chart = mgr.charts['c-x'];
-    assert.equal(chart.options.plugins.datalabels, false);
+    assert.equal(chart.options.plugins.datalabels.display, false);
 
     mgr.draw('c-x', 'Słupek', datasets, { rawData, type: 'bar', showDataLabels: true });
     assert.equal(mgr.charts['c-x'], chart);
@@ -108,11 +108,11 @@ test('draw pokazuje etykiety dla maksymalnie 30 pozycji wykresu słupkowego', ()
 
     mgr.draw('c-x', 'Słupek', datasets, { rawData: rawData.slice(0, 30), type: 'bar' });
     const chart = mgr.charts['c-x'];
-    assert.notEqual(chart.options.plugins.datalabels, false);
+    assert.equal(typeof chart.options.plugins.datalabels.display, 'function');
 
     mgr.draw('c-x', 'Słupek', datasets, { rawData, type: 'bar' });
-    assert.equal(chart.options.plugins.datalabels, false);
+    assert.equal(chart.options.plugins.datalabels.display, false);
 
     mgr.draw('c-x', 'Słupek', datasets, { rawData: rawData.slice(0, 30), type: 'bar' });
-    assert.notEqual(chart.options.plugins.datalabels, false);
+    assert.equal(typeof chart.options.plugins.datalabels.display, 'function');
 });
