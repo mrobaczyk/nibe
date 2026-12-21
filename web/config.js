@@ -346,7 +346,6 @@ export const CONFIG = {
             kpiId: 'starts',
             title: () => `STARTY SPRĘŻARKI`,
             stacked: true,
-            showLegend: true,
             datasets: [
                 { l: 'Starty CO / CWU', k: 'starts_normal', c: '#3b82f6', t: 'bar', p: 0 },
                 { l: 'Defrosty', k: 'starts_defrost', c: '#fbbf24', t: 'bar', p: 0 },

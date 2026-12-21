@@ -73,7 +73,7 @@ export class ChartManager {
         };
 
         const existing = this.charts[id];
-        options.plugins.legend.display = existing?.options.plugins.legend.display ?? Boolean(extraOptions.showLegend);
+        if (existing) options.plugins.legend.display = existing.options.plugins.legend.display;
         if (existing && existing.config.type === chartType) {
             // Aktualizacja istniejącej instancji zamiast niszczenia i tworzenia od nowa:
             // oszczędza ~50 ms na renderze i nie miga canvasem.

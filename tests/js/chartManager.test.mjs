@@ -27,6 +27,7 @@ globalThis.Chart = Object.assign(FakeChart, {
 globalThis.document = { getElementById: (id) => ({ id }) };
 
 const { ChartManager } = await import('../../web/charts.js');
+const { CONFIG } = await import('../../web/config.js');
 
 function drawArgs(overrides = {}) {
     return {
@@ -96,16 +97,18 @@ test('draw wyłącza i przywraca etykiety słupków podczas aktualizacji wykresu
     assert.equal(chart.options.plugins.datalabels.display(ctx), true);
 });
 
-test('draw pokazuje legendę startów i zachowuje jej stan po odświeżeniu', () => {
+test('draw ukrywa legendę startów i zachowuje jej stan po włączeniu', () => {
     const mgr = new ChartManager();
-    const { datasets, rawData } = drawArgs();
-    mgr.draw('c-x', 'Starty', datasets, { rawData, type: 'bar', showLegend: true });
-    const chart = mgr.charts['c-x'];
-    assert.equal(chart.options.plugins.legend.display, true);
-
-    mgr.toggleLegend('c-x');
-    mgr.draw('c-x', 'Starty', datasets, { rawData, type: 'bar', showLegend: true });
+    const config = CONFIG.CHART_CONFIG.find(chart => chart.id === 'c-daily-starts');
+    const { rawData } = drawArgs();
+    const options = { ...config, rawData, type: 'bar' };
+    mgr.draw(config.id, 'Starty', config.datasets, options);
+    const chart = mgr.charts[config.id];
     assert.equal(chart.options.plugins.legend.display, false);
+
+    mgr.toggleLegend(config.id);
+    mgr.draw(config.id, 'Starty', config.datasets, options);
+    assert.equal(chart.options.plugins.legend.display, true);
 });
 
 test('draw pokazuje etykiety dla maksymalnie 30 pozycji wykresu słupkowego', () => {
