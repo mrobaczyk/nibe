@@ -81,3 +81,38 @@ test('draw niszczy i odtwarza wykres przy zmianie typu', () => {
     assert.notEqual(mgr.charts['c-x'], first);
     assert.equal(mgr.charts['c-x'].type, 'bar');
 });
+
+test('draw wyłącza i przywraca etykiety słupków podczas aktualizacji wykresu', () => {
+    const mgr = new ChartManager();
+    const { datasets, rawData } = drawArgs();
+    const ctx = { dataset: { data: [{ y: 2 }] }, dataIndex: 0, chart: { config: { type: 'bar' } } };
+
+    mgr.draw('c-x', 'Słupek', datasets, { rawData, type: 'bar', showDataLabels: false });
+    const chart = mgr.charts['c-x'];
+    assert.equal(chart.options.plugins.datalabels, false);
+
+    mgr.draw('c-x', 'Słupek', datasets, { rawData, type: 'bar', showDataLabels: true });
+    assert.equal(mgr.charts['c-x'], chart);
+    assert.equal(chart.options.plugins.datalabels.display(ctx), true);
+});
+
+test('draw pokazuje etykiety dla maksymalnie 30 pozycji wykresu słupkowego', () => {
+    const mgr = new ChartManager();
+    const datasets = [
+        { l: 'A', k: 'v', c: '#111111', t: 'bar' },
+        { l: 'B', k: 'v', c: '#222222', t: 'bar' }
+    ];
+    const rawData = Array.from({ length: 31 }, (_, i) => ({
+        ts: '2026-01-01 00:00', tsMs: Date.UTC(2026, 0, 1, i), v: 1
+    }));
+
+    mgr.draw('c-x', 'Słupek', datasets, { rawData: rawData.slice(0, 30), type: 'bar' });
+    const chart = mgr.charts['c-x'];
+    assert.notEqual(chart.options.plugins.datalabels, false);
+
+    mgr.draw('c-x', 'Słupek', datasets, { rawData, type: 'bar' });
+    assert.equal(chart.options.plugins.datalabels, false);
+
+    mgr.draw('c-x', 'Słupek', datasets, { rawData: rawData.slice(0, 30), type: 'bar' });
+    assert.notEqual(chart.options.plugins.datalabels, false);
+});

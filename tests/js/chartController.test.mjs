@@ -30,15 +30,66 @@ test('loadChartPreferences defaults every charted KPI to enabled', () => {
     }
 });
 
-test('isChartAvailable hides non-historical charts beyond a 1-month range', () => {
-    const ctrl = makeController({ getActiveFrame: () => '3m' });
-    assert.equal(ctrl.isChartAvailable('c-stats'), false);
-    assert.equal(ctrl.isChartAvailable('c-daily-something'), true);
+test('isChartAvailable hides line charts for monthly ranges and 90d', () => {
+    for (const frame of ['1m', '3m', '12m', '90d']) {
+        const ctrl = makeController({ getActiveFrame: () => frame });
+        assert.equal(ctrl.isChartAvailable('c-stats'), false, frame);
+        assert.equal(ctrl.isChartAvailable('c-daily-something'), true, frame);
+    }
 });
 
 test('isChartAvailable keeps charts available for short ranges', () => {
-    const ctrl = makeController({ getActiveFrame: () => '24h' });
-    assert.equal(ctrl.isChartAvailable('c-stats'), true);
+    for (const frame of ['24h', '72h', '30d']) {
+        const ctrl = makeController({ getActiveFrame: () => frame });
+        assert.equal(ctrl.isChartAvailable('c-stats'), true, frame);
+    }
+});
+
+test('syncChartVisibility hides and restores line charts when the range changes', () => {
+    const originalDocument = globalThis.document;
+    const chart = CONFIG.CHART_CONFIG.find(cfg => !cfg.id.startsWith('c-daily-'));
+    const card = { style: {} };
+    let frame = '30d';
+    let destroyed = 0;
+    const mgr = { charts: { [chart.id]: { destroy: () => destroyed++ } }, draw: () => {} };
+    globalThis.document = { getElementById: id => id === `p-${chart.id}` ? card : null };
+    try {
+        const ctrl = new ChartController(mgr, { getActiveFrame: () => frame });
+        ctrl.syncChartVisibility();
+        assert.equal(card.style.display, '');
+        frame = '1m';
+        ctrl.syncChartVisibility();
+        assert.equal(card.style.display, 'none');
+        assert.equal(destroyed, 1);
+        frame = '90d';
+        ctrl.syncChartVisibility();
+        assert.equal(card.style.display, 'none');
+        frame = '30d';
+        ctrl.syncChartVisibility();
+        assert.equal(card.style.display, '');
+        assert.equal(ctrl.chartPreferences[chart.kpiId], true);
+    } finally {
+        globalThis.document = originalDocument;
+    }
+});
+
+test('renderChart disables bar labels for 72h and 90d and restores them on range change', () => {
+    let frame = '90d';
+    const calls = [];
+    const ctrl = new ChartController({ charts: {}, draw: (...args) => calls.push(args) }, {
+        getActiveFrame: () => frame
+    });
+    ctrl.setRenderJob('c-daily-test', { title: 'Test', datasets: [], rawData: [], options: { type: 'bar' } });
+
+    ctrl.renderChart('c-daily-test');
+    frame = '72h';
+    ctrl.renderChart('c-daily-test');
+    frame = '30d';
+    ctrl.renderChart('c-daily-test');
+    frame = '3m';
+    ctrl.renderChart('c-daily-test');
+
+    assert.deepEqual(calls.map(call => call[3].showDataLabels), [false, false, true, true]);
 });
 
 test('toggleKpiCharts flips and persists the preference for a KPI', () => {

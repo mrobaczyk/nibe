@@ -19,7 +19,7 @@ export const verticalLinePlugin = {
     }
 };
 
-export function getPluginsConfig(title, isBar, unit, type, onLegendToggle) {
+export function getPluginsConfig(title, isBar, unit, type, onLegendToggle, showDataLabels = true) {
     return {
         verticalLine: {},
         title: {
@@ -82,7 +82,7 @@ export function getPluginsConfig(title, isBar, unit, type, onLegendToggle) {
             }
         },
         tooltip: getTooltipConfig(unit, type),
-        datalabels: getDatalabelsConfig(isBar),
+        datalabels: showDataLabels ? getDatalabelsConfig(isBar) : false,
     };
 }
 

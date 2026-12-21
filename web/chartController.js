@@ -44,8 +44,9 @@ export class ChartController {
 
     isChartAvailable(chartId) {
         const isHistorical = chartId.startsWith('c-daily-');
-        const longRange = /^([0-9]+)m$/.exec(this.getActiveFrame());
-        return !longRange || Number(longRange[1]) <= 1 || isHistorical;
+        const frame = this.getActiveFrame();
+        const longRange = frame === '90d' || /^([0-9]+)m$/.test(frame);
+        return !longRange || isHistorical;
     }
 
     createChartsContainers() {
@@ -86,7 +87,8 @@ export class ChartController {
         const rawData = typeof job.rawData === 'function' ? job.rawData() : job.rawData;
         this.chartMgr.draw(chartId, job.title, job.datasets, {
             ...job.options,
-            rawData
+            rawData,
+            showDataLabels: !['72h', '90d'].includes(this.getActiveFrame())
         });
     }
 

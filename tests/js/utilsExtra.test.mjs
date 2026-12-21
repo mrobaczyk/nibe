@@ -63,6 +63,8 @@ test('computeNextOffset: krótkie zakresy krokują godzinami/dobami, długie dob
     const hours = off => Math.round((now + off - now) / 3600000);
     assert.equal(hours(computeNextOffset('24h', 0, 'small', -1, now)), -1);
     assert.equal(hours(computeNextOffset('24h', 0, 'large', -1, now)), -24);
+    assert.equal(hours(computeNextOffset('72h', 0, 'small', -1, now)), -24);
+    assert.equal(hours(computeNextOffset('72h', 0, 'large', -1, now)), -168);
     assert.equal(hours(computeNextOffset('7d', 0, 'small', -1, now)), -24);
     assert.equal(hours(computeNextOffset('7d', 0, 'large', -1, now)), -168);
 });

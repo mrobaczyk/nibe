@@ -537,10 +537,31 @@ test('calculateRange computes an hourly window ending at the reference hour', ()
     assert.ok(Math.abs(range.durationHrs - 3) < 0.01);
 });
 
+test('calculateRange computes the 72-hour window', () => {
+    const reference = new Date(2026, 0, 15, 13, 30, 0);
+    const range = calculateRange('72h', reference);
+    assert.equal(range.startDate.getFullYear(), 2026);
+    assert.equal(range.startDate.getMonth(), 0);
+    assert.equal(range.startDate.getDate(), 12);
+    assert.equal(range.startDate.getHours(), 14);
+    assert.equal(range.endDate.getHours(), 13);
+    assert.ok(Math.abs(range.durationHrs - 72) < 0.01);
+});
+
 test('calculateRange computes a full-day window for day frames', () => {
     const reference = new Date(2026, 0, 15, 13, 30, 0);
     const range = calculateRange('3d', reference);
     assert.equal(range.startDate.getDate(), 13);
+    assert.equal(range.startDate.getHours(), 0);
+    assert.equal(range.endDate.getHours(), 23);
+});
+
+test('calculateRange computes a 90-day full-day window', () => {
+    const reference = new Date(2026, 0, 15, 13, 30, 0);
+    const range = calculateRange('90d', reference);
+    assert.equal(range.startDate.getDate(), 18);
+    assert.equal(range.startDate.getMonth(), 9);
+    assert.equal(range.startDate.getFullYear(), 2025);
     assert.equal(range.startDate.getHours(), 0);
     assert.equal(range.endDate.getHours(), 23);
 });

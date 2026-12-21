@@ -55,7 +55,7 @@ export class ChartManager {
             intersect: false,
             events: ['mousemove', 'mouseout', 'click', 'touchstart', 'touchmove', 'touchend'],
             onHover: (event, elements, chart) => this._handleHover(event, elements, chart),
-            plugins: getPluginsConfig(title, isBar, unit, chartType, (chartId, label, isVisible) => this._rememberLegendState(chartId, label, isVisible)),
+            plugins: getPluginsConfig(title, isBar, unit, chartType, (chartId, label, isVisible) => this._rememberLegendState(chartId, label, isVisible), !isBar || (extraOptions.showDataLabels !== false && rawData.length <= 30)),
             scales: {
                 // Przekazujemy min/max do skali czasu
                 x: getXScale(isBar, timeUnit, tickLimitX, stacked, min, max, extraOptions.aggType),
