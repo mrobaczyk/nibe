@@ -83215,3 +83215,4 @@
 {"ts":"2026-12-21 03:25","dm":-260.0,"supply_line_eb101":27.6,"hot_gas":46.3,"liquid_line":24.3,"op_time_total":2660.0,"evap":2.8,"pump_speed":34.0,"compressor_hz":27.0}
 {"ts":"2026-12-21 03:30","outdoor":5.7,"dm":-263.0,"return_line_eb101":23.9,"hot_gas":49.5,"liquid_line":23.8,"kwh_p_heat":9368.1,"evap":2.3}
 {"ts":"2026-12-21 03:35","dm":-267.0,"hot_gas":51.5,"suction_gas":8.5,"evap":1.8}
+{"ts":"2026-12-21 03:40","supply_line":27.3,"bt25_temp":23.4,"dm":-270.0,"hot_gas":52.6}
