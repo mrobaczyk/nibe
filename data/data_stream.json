@@ -83615,3 +83615,4 @@
 {"ts":"2026-12-22 12:00","hot_gas":55.7,"suction_gas":7.6,"kwh_p_heat":9446.1,"pump_speed":44.0}
 {"ts":"2026-12-22 12:05","bt25_temp":24.4,"liquid_line":24.4,"op_time_total":2688.0,"pump_speed":41.0}
 {"ts":"2026-12-22 12:10","return_line":24.5,"kwh_p_heat":9446.6}
+{"ts":"2026-12-22 12:15","dm":-241.0,"hot_gas":56.3}
