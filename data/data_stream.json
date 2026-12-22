@@ -83640,3 +83640,4 @@
 {"ts":"2026-12-22 14:05","hot_gas":56.3,"op_time_total":2690.0,"kwh_p_heat":9452.6}
 {"ts":"2026-12-22 14:10","bt25_temp":24.4,"evap":-2.9,"compressor_hz":31.0}
 {"ts":"2026-12-22 14:15","return_line":24.5,"cwu_load":35.2,"dm":-210.0,"hot_gas":56.9,"kwh_p_heat":9453.1,"pump_speed":40.0}
+{"ts":"2026-12-22 14:20","cwu_upper":43.1,"cwu_load":28.2,"dm":-209.0}
