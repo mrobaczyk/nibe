@@ -83554,3 +83554,4 @@
 {"ts":"2026-12-22 06:55","dm":-39.0,"pump_speed":43.0}
 {"ts":"2026-12-22 07:00","cwu_upper":47.1,"dm":-35.0,"kwh_p_heat":9437.6,"pump_speed":44.0}
 {"ts":"2026-12-22 07:05","cwu_load":44.7,"dm":-31.0,"return_line_eb101":25.2,"pump_speed":43.0}
+{"ts":"2026-12-22 07:10","dm":-27.0,"return_line_eb101":25.7,"liquid_line":24.5,"kwh_p_heat":9438.1,"pump_speed":44.0}
