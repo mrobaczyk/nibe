@@ -83613,3 +83613,4 @@
 {"ts":"2026-12-22 11:50","dm":-242.0,"hot_gas":54.1,"kwh_p_heat":9445.6}
 {"ts":"2026-12-22 11:55","supply_line":28.1,"return_line_eb101":24.8,"supply_line_eb101":28.8,"hot_gas":54.6,"pump_speed":41.0}
 {"ts":"2026-12-22 12:00","hot_gas":55.7,"suction_gas":7.6,"kwh_p_heat":9446.1,"pump_speed":44.0}
+{"ts":"2026-12-22 12:05","bt25_temp":24.4,"liquid_line":24.4,"op_time_total":2688.0,"pump_speed":41.0}
