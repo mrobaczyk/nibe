@@ -83599,3 +83599,4 @@
 {"ts":"2026-12-22 10:40","dm":-223.0,"liquid_line":25.0,"kwh_p_heat":9442.1,"high_pressure":16.6}
 {"ts":"2026-12-22 10:45","supply_line_eb101":28.6}
 {"ts":"2026-12-22 10:50","supply_line":28.1,"liquid_line":25.5,"kwh_p_heat":9442.6}
+{"ts":"2026-12-22 10:55","dm":-222.0,"return_line_eb101":24.9}
