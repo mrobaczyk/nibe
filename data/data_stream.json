@@ -83694,3 +83694,4 @@
 {"ts":"2026-12-22 18:35","supply_line":28.6,"return_line":25.0,"dm":-97.0,"supply_line_eb101":29.3,"hot_gas":58.0,"liquid_line":24.4}
 {"ts":"2026-12-22 18:40","dm":-93.0,"liquid_line":24.9,"kwh_p_heat":9466.6}
 {"ts":"2026-12-22 18:45","dm":-89.0,"hot_gas":58.5,"pump_speed":45.0}
+{"ts":"2026-12-22 18:50","room":22.9,"dm":-85.0,"kwh_p_heat":9467.1}
