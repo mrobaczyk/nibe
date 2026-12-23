@@ -84033,3 +84033,4 @@
 {"ts":"2026-12-23 22:50","hot_gas":55.7,"kwh_p_heat":9538.1,"evap":-0.3,"pump_speed":42.0,"compressor_hz":31.0}
 {"ts":"2026-12-23 22:55","supply_line":28.1,"bt25_temp":24.4,"return_line_eb101":24.9,"suction_gas":7.4,"evap":-2.3}
 {"ts":"2026-12-23 23:00","return_line":24.5,"dm":-195.0,"kwh_p_heat":9538.6,"evap":-2.2,"pump_speed":41.0}
+{"ts":"2026-12-23 23:05","dm":-193.0}
