@@ -83988,3 +83988,4 @@
 {"ts":"2026-12-23 19:05","dm":-159.0,"suction_gas":16.4}
 {"ts":"2026-12-23 19:10","dm":-171.0,"liquid_line":9.0,"evap":0.6}
 {"ts":"2026-12-23 19:15"}
+{"ts":"2026-12-23 19:20","supply_line":23.6,"dm":-189.0,"supply_line_eb101":25.4,"hot_gas":47.3,"liquid_line":23.9,"suction_gas":5.4,"starts":2687.0,"evap":0.1,"pump_speed":57.0,"high_pressure":15.2,"low_pressure":5.5,"compressor_hz":40.0,"priority":30.0}
