@@ -84010,3 +84010,4 @@
 {"ts":"2026-12-23 20:55","supply_line":28.1,"return_line":24.5,"bt25_temp":24.4,"return_line_eb101":25.0,"hot_gas":55.7,"kwh_p_heat":9532.1,"pump_speed":48.0}
 {"ts":"2026-12-23 21:01","dm":-226.0,"supply_line_eb101":28.9,"hot_gas":56.3}
 {"ts":"2026-12-23 21:05","dm":-225.0,"hot_gas":56.9,"kwh_p_heat":9532.6,"pump_speed":50.0}
+{"ts":"2026-12-23 21:10","dm":-223.0,"pump_speed":47.0}
