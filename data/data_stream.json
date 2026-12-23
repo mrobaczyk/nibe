@@ -83895,3 +83895,4 @@
 {"ts":"2026-12-23 11:20","dm":-212.0,"kwh_p_heat":9507.6,"evap":-3.8,"compressor_hz":38.0}
 {"ts":"2026-12-23 11:25","outdoor":3.2,"dm":-208.0,"suction_gas":5.0,"kwh_p_heat":9508.1,"evap":-4.3,"pump_speed":51.0}
 {"ts":"2026-12-23 11:30","dm":-204.0,"suction_gas":4.5,"evap":-4.8}
+{"ts":"2026-12-23 11:35","dm":-200.0,"suction_gas":2.5,"kwh_p_heat":9508.6,"evap":-6.3,"low_pressure":5.2}
