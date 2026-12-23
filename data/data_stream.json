@@ -83896,3 +83896,4 @@
 {"ts":"2026-12-23 11:25","outdoor":3.2,"dm":-208.0,"suction_gas":5.0,"kwh_p_heat":9508.1,"evap":-4.3,"pump_speed":51.0}
 {"ts":"2026-12-23 11:30","dm":-204.0,"suction_gas":4.5,"evap":-4.8}
 {"ts":"2026-12-23 11:35","dm":-200.0,"suction_gas":2.5,"kwh_p_heat":9508.6,"evap":-6.3,"low_pressure":5.2}
+{"ts":"2026-12-23 11:40","dm":-196.0,"supply_line_eb101":28.5,"hot_gas":60.0,"suction_gas":1.5,"evap":-9.4,"pump_speed":65.0,"high_pressure":9.3,"low_pressure":8.9,"compressor_hz":25.0,"defrosting":1.0}
