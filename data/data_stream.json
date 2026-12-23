@@ -83815,3 +83815,4 @@
 {"ts":"2026-12-23 04:40","dm":-127.0,"hot_gas":59.5,"liquid_line":25.3,"kwh_p_heat":9491.6}
 {"ts":"2026-12-23 04:45","supply_line":29.1,"dm":-123.0,"return_line_eb101":25.9,"liquid_line":25.2}
 {"ts":"2026-12-23 04:50","bt25_temp":25.4,"dm":-119.0,"return_line_eb101":25.4,"kwh_p_heat":9492.1}
+{"ts":"2026-12-23 04:55","dm":-115.0,"return_line_eb101":25.9,"liquid_line":24.6}
