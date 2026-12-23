@@ -83915,3 +83915,4 @@
 {"ts":"2026-12-23 13:00","dm":-152.0,"return_line_eb101":25.7,"pump_speed":47.0}
 {"ts":"2026-12-23 13:05","dm":-148.0,"hot_gas":58.4,"kwh_p_heat":9513.6,"evap":-4.0}
 {"ts":"2026-12-23 13:10","dm":-144.0,"liquid_line":25.5,"suction_gas":5.7,"op_time_total":2709.0}
+{"ts":"2026-12-23 13:15","dm":-140.0,"liquid_line":26.0,"suction_gas":4.7,"kwh_p_heat":9514.1,"evap":-4.5}
