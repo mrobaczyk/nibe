@@ -83858,3 +83858,4 @@
 {"ts":"2026-12-23 08:15","dm":-13.0,"supply_line_eb101":23.3,"hot_gas":32.2,"liquid_line":17.3,"suction_gas":19.2}
 {"ts":"2026-12-23 08:20","return_line":23.0,"dm":-21.0,"return_line_eb101":23.2,"liquid_line":16.3,"high_pressure":11.6}
 {"ts":"2026-12-23 08:25","supply_line":23.1,"bt25_temp":22.9,"dm":-30.0,"hot_gas":31.2,"liquid_line":15.3}
+{"ts":"2026-12-23 08:30","dm":-38.0,"liquid_line":14.2,"suction_gas":18.7,"evap":0.5}
