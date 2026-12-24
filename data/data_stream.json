@@ -84148,3 +84148,4 @@
 {"ts":"2026-12-24 08:30","dm":-114.0,"supply_line_eb101":22.4,"hot_gas":28.2,"liquid_line":11.0,"suction_gas":17.8}
 {"ts":"2026-12-24 08:35","dm":-124.0}
 {"ts":"2026-12-24 08:40","cwu_upper":32.1,"dm":-134.0,"liquid_line":10.6,"suction_gas":17.3}
+{"ts":"2026-12-24 08:45","supply_line":22.1,"dm":-144.0,"liquid_line":10.1}
