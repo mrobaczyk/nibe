@@ -84320,3 +84320,4 @@
 {"ts":"2026-12-24 22:50","dm":-85.0,"hot_gas":29.2,"liquid_line":13.0,"suction_gas":18.9}
 {"ts":"2026-12-24 22:55","dm":-94.0,"supply_line_eb101":22.2,"liquid_line":12.2}
 {"ts":"2026-12-24 23:00","supply_line":22.1,"dm":-104.0,"liquid_line":11.9}
+{"ts":"2026-12-24 23:05","dm":-114.0,"supply_line_eb101":22.7,"liquid_line":11.4,"suction_gas":18.4}
