@@ -84258,3 +84258,4 @@
 {"ts":"2026-12-24 17:40","dm":-92.0,"return_line_eb101":24.9,"kwh_p_heat":9585.6}
 {"ts":"2026-12-24 17:45","dm":-89.0,"return_line_eb101":24.4,"supply_line_eb101":28.5,"pump_speed":34.0}
 {"ts":"2026-12-24 17:50","dm":-86.0,"return_line_eb101":24.9,"supply_line_eb101":29.0,"pump_speed":31.0}
+{"ts":"2026-12-24 17:55","dm":-84.0,"return_line_eb101":24.4,"supply_line_eb101":28.5,"kwh_p_heat":9586.1,"pump_speed":34.0}
