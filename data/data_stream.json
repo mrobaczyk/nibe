@@ -84194,3 +84194,4 @@
 {"ts":"2026-12-24 12:20","dm":-220.0}
 {"ts":"2026-12-24 12:25","dm":-218.0,"kwh_p_heat":9571.6}
 {"ts":"2026-12-24 12:30","dm":-216.0,"pump_speed":34.0}
+{"ts":"2026-12-24 12:35","cwu_upper":31.6,"dm":-214.0,"liquid_line":23.5,"op_time_total":2728.0,"pump_speed":65.0,"high_pressure":12.3,"low_pressure":9.9,"defrosting":1.0}
