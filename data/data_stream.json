@@ -84168,3 +84168,4 @@
 {"ts":"2026-12-24 10:10","outdoor":6.2,"supply_line":27.6,"out_avg":4.1,"dm":-239.0,"hot_gas":51.5,"kwh_p_heat":9565.6}
 {"ts":"2026-12-24 10:15","bt25_temp":23.9,"dm":-240.0}
 {"ts":"2026-12-24 10:20","return_line":24.0,"return_line_eb101":24.5,"hot_gas":52.6,"suction_gas":9.4}
+{"ts":"2026-12-24 10:25","dm":-241.0,"kwh_p_heat":9566.1,"compressor_hz":25.0}
