@@ -84239,3 +84239,4 @@
 {"ts":"2026-12-24 16:05","dm":-130.0,"hot_gas":50.0,"suction_gas":9.4}
 {"ts":"2026-12-24 16:10","room":22.5,"dm":-129.0,"supply_line_eb101":28.6,"hot_gas":51.0,"kwh_p_heat":9581.6,"evap":2.9}
 {"ts":"2026-12-24 16:15","cwu_upper":31.1,"dm":-127.0,"hot_gas":51.5,"pump_speed":32.0}
+{"ts":"2026-12-24 16:20","supply_line":28.1,"dm":-126.0,"hot_gas":52.6,"kwh_p_heat":9582.1,"pump_speed":34.0}
