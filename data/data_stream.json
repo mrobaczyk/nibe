@@ -84555,3 +84555,4 @@
 {"ts":"2026-12-25 18:25","dm":-144.0,"kwh_p_heat":9645.6}
 {"ts":"2026-12-25 18:30","dm":-141.0}
 {"ts":"2026-12-25 18:35","dm":-137.0,"hot_gas":55.2,"suction_gas":7.5,"kwh_p_heat":9646.1}
+{"ts":"2026-12-25 18:40","supply_line":25.2,"dm":-134.0,"supply_line_eb101":19.1,"hot_gas":47.0,"liquid_line":4.9,"suction_gas":22.1,"evap":-0.1,"pump_speed":65.0,"high_pressure":8.9,"low_pressure":8.9,"compressor_hz":50.0,"defrosting":1.0}
