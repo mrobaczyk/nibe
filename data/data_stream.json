@@ -84618,3 +84618,4 @@
 {"ts":"2026-12-25 23:40","supply_line":28.7,"dm":-13.0,"kwh_p_heat":9661.6,"pump_speed":42.0}
 {"ts":"2026-12-25 23:45","return_line":25.0,"dm":-9.0,"liquid_line":25.8,"pump_speed":39.0}
 {"ts":"2026-12-25 23:50","dm":-5.0,"liquid_line":25.3,"kwh_p_heat":9662.1}
+{"ts":"2026-12-25 23:55","cwu_upper":51.1,"dm":-1.0,"liquid_line":25.8}
