@@ -84412,3 +84412,4 @@
 {"ts":"2026-12-25 06:30","dm":-257.0,"supply_line_eb101":28.5,"hot_gas":54.6}
 {"ts":"2026-12-25 06:35","kwh_p_heat":9616.1,"evap":-2.4}
 {"ts":"2026-12-25 06:40","supply_line":28.1,"dm":-256.0,"hot_gas":55.7,"suction_gas":7.3,"evap":-0.4,"pump_speed":43.0,"high_pressure":16.8}
+{"ts":"2026-12-25 06:45","bt25_temp":24.4,"dm":-255.0,"return_line_eb101":24.9,"kwh_p_heat":9616.6,"evap":-2.5}
