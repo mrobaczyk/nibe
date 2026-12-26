@@ -84641,3 +84641,4 @@
 {"ts":"2026-12-26 01:35","dm":-112.0,"hot_gas":28.2,"liquid_line":11.4}
 {"ts":"2026-12-26 01:40","dm":-122.0,"supply_line_eb101":22.3,"liquid_line":11.0}
 {"ts":"2026-12-26 01:45","outdoor":4.2,"cwu_upper":49.6,"dm":-133.0,"supply_line_eb101":22.8,"liquid_line":10.5}
+{"ts":"2026-12-26 01:50","dm":-144.0,"liquid_line":10.4,"suction_gas":17.4}
