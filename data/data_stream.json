@@ -84643,3 +84643,4 @@
 {"ts":"2026-12-26 01:45","outdoor":4.2,"cwu_upper":49.6,"dm":-133.0,"supply_line_eb101":22.8,"liquid_line":10.5}
 {"ts":"2026-12-26 01:50","dm":-144.0,"liquid_line":10.4,"suction_gas":17.4}
 {"ts":"2026-12-26 01:55","supply_line":22.2,"dm":-155.0,"high_pressure":9.7}
+{"ts":"2026-12-26 02:00","dm":-165.0,"supply_line_eb101":22.3,"liquid_line":10.0}
