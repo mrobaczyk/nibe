@@ -84882,3 +84882,4 @@
 {"ts":"2026-12-26 21:40","outdoor":5.7,"supply_line":28.7,"cwu_load":31.2,"bt25_temp":24.9,"dm":-67.0,"kwh_p_heat":9711.1,"evap":1.1}
 {"ts":"2026-12-26 21:45","cwu_upper":41.1,"dm":-63.0}
 {"ts":"2026-12-26 21:50","return_line":25.0,"dm":-59.0,"liquid_line":25.4,"kwh_p_heat":9711.6,"evap":0.1,"compressor_hz":27.0}
+{"ts":"2026-12-26 21:55","dm":-55.0,"liquid_line":25.0,"evap":0.7}
