@@ -84645,3 +84645,4 @@
 {"ts":"2026-12-26 01:55","supply_line":22.2,"dm":-155.0,"high_pressure":9.7}
 {"ts":"2026-12-26 02:00","dm":-165.0,"supply_line_eb101":22.3,"liquid_line":10.0}
 {"ts":"2026-12-26 02:05","dm":-176.0}
+{"ts":"2026-12-26 02:10","supply_line":23.2,"cwu_load":40.2,"dm":-187.0,"supply_line_eb101":25.8,"hot_gas":45.8,"liquid_line":24.0,"suction_gas":6.2,"starts":2707.0,"evap":-3.3,"pump_speed":61.0,"high_pressure":15.4,"low_pressure":5.8,"compressor_hz":40.0,"priority":30.0}
