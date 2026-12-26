@@ -84750,3 +84750,4 @@
 {"ts":"2026-12-26 10:40","dm":-43.0,"return_line_eb101":25.7,"op_time_total":2769.0}
 {"ts":"2026-12-26 10:45","cwu_upper":41.1,"dm":-39.0,"return_line_eb101":25.2,"hot_gas":55.8,"liquid_line":25.4,"kwh_p_heat":9689.6}
 {"ts":"2026-12-26 10:50","dm":-35.0,"liquid_line":24.9}
+{"ts":"2026-12-26 10:55","dm":-31.0,"liquid_line":25.3,"kwh_p_heat":9690.1}
