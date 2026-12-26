@@ -84884,3 +84884,4 @@
 {"ts":"2026-12-26 21:50","return_line":25.0,"dm":-59.0,"liquid_line":25.4,"kwh_p_heat":9711.6,"evap":0.1,"compressor_hz":27.0}
 {"ts":"2026-12-26 21:55","dm":-55.0,"liquid_line":25.0,"evap":0.7}
 {"ts":"2026-12-26 22:00","dm":-51.0,"liquid_line":25.5,"op_time_total":2778.0,"kwh_p_heat":9712.1,"evap":0.1,"pump_speed":35.0}
+{"ts":"2026-12-26 22:05","dm":-46.0,"evap":1.1}
