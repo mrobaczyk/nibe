@@ -85066,3 +85066,4 @@
 {"ts":"2026-12-27 13:00","cwu_load":37.2,"dm":-168.0,"liquid_line":25.1,"suction_gas":9.7,"kwh_p_heat":9738.6}
 {"ts":"2026-12-27 13:05","cwu_load":35.2,"dm":-165.0,"liquid_line":25.5,"pump_speed":33.0}
 {"ts":"2026-12-27 13:10","cwu_load":32.7,"dm":-162.0,"kwh_p_heat":9739.1,"pump_speed":35.0}
+{"ts":"2026-12-27 13:15","cwu_upper":43.6,"cwu_load":30.2,"dm":-160.0,"evap":1.7}
