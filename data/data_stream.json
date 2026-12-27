@@ -85158,3 +85158,4 @@
 {"ts":"2026-12-27 20:40","supply_line":28.2,"return_line":24.5,"bt25_temp":24.4,"hot_gas":56.9,"evap":-2.8,"pump_speed":47.0,"compressor_hz":33.0}
 {"ts":"2026-12-27 20:45","dm":-220.0,"supply_line_eb101":29.1,"kwh_p_heat":9754.6}
 {"ts":"2026-12-27 20:50","dm":-219.0,"return_line_eb101":25.1,"supply_line_eb101":28.6,"pump_speed":45.0}
+{"ts":"2026-12-27 20:55","dm":-218.0,"supply_line_eb101":29.1,"kwh_p_heat":9755.1}
