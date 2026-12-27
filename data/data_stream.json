@@ -84999,3 +84999,4 @@
 {"ts":"2026-12-27 07:25","outdoor":6.2,"dm":-48.0,"liquid_line":25.8}
 {"ts":"2026-12-27 07:30","out_avg":5.0,"dm":-44.0,"liquid_line":25.3,"kwh_p_heat":9731.1}
 {"ts":"2026-12-27 07:35","dm":-39.0,"liquid_line":25.8}
+{"ts":"2026-12-27 07:40","dm":-35.0,"return_line_eb101":24.8,"op_time_total":2785.0,"kwh_p_heat":9731.6,"evap":1.3,"compressor_hz":25.0}
