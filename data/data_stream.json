@@ -85056,3 +85056,4 @@
 {"ts":"2026-12-27 12:10","outdoor":7.7,"return_line":24.0,"dm":-196.0,"return_line_eb101":24.5,"liquid_line":25.3}
 {"ts":"2026-12-27 12:15","dm":-194.0,"liquid_line":25.2,"kwh_p_heat":9736.6}
 {"ts":"2026-12-27 12:20","dm":-191.0,"supply_line_eb101":28.6,"hot_gas":52.6,"op_time_total":2787.0}
+{"ts":"2026-12-27 12:25","supply_line":28.0,"dm":-188.0,"kwh_p_heat":9737.1,"pump_speed":35.0}
