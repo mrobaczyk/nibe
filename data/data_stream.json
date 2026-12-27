@@ -84997,3 +84997,4 @@
 {"ts":"2026-12-27 07:15","dm":-56.0,"supply_line_eb101":29.0,"kwh_p_heat":9730.6,"evap":3.1,"pump_speed":34.0}
 {"ts":"2026-12-27 07:20","cwu_upper":47.1,"bt25_temp":24.9,"dm":-52.0,"liquid_line":25.3}
 {"ts":"2026-12-27 07:25","outdoor":6.2,"dm":-48.0,"liquid_line":25.8}
+{"ts":"2026-12-27 07:30","out_avg":5.0,"dm":-44.0,"liquid_line":25.3,"kwh_p_heat":9731.1}
