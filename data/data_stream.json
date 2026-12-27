@@ -84992,3 +84992,4 @@
 {"ts":"2026-12-27 06:50","outdoor":5.7,"bt25_temp":25.4,"dm":-84.0,"evap":2.6,"pump_speed":36.0}
 {"ts":"2026-12-27 06:55","supply_line":29.0,"dm":-78.0,"return_line_eb101":25.4,"hot_gas":54.8,"suction_gas":9.2,"kwh_p_heat":9729.6}
 {"ts":"2026-12-27 07:00","dm":-66.0,"kwh_p_heat":9730.1,"compressor_hz":26.0}
+{"ts":"2026-12-27 07:05"}
