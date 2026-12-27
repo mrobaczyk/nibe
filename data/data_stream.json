@@ -85019,3 +85019,4 @@
 {"ts":"2026-12-27 09:05","supply_line":23.5,"dm":-3.0,"supply_line_eb101":23.3,"hot_gas":30.2,"liquid_line":19.3,"evap":7.4}
 {"ts":"2026-12-27 09:10","return_line":23.0,"bt25_temp":22.9,"dm":-7.0,"return_line_eb101":23.1,"liquid_line":18.8,"high_pressure":12.7}
 {"ts":"2026-12-27 09:15","outdoor":7.2,"supply_line":23.0,"dm":-12.0,"liquid_line":18.3}
+{"ts":"2026-12-27 09:20","cwu_upper":45.6,"dm":-17.0}
