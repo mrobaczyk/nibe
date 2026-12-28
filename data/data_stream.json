@@ -85280,3 +85280,4 @@
 {"ts":"2026-12-28 06:50","cwu_load":35.7,"dm":-227.0,"kwh_p_heat":9779.6}
 {"ts":"2026-12-28 06:55","cwu_upper":47.1,"cwu_load":27.2,"dm":-223.0,"pump_speed":49.0,"compressor_hz":34.0}
 {"ts":"2026-12-28 07:00","cwu_upper":46.6,"cwu_load":23.7,"dm":-220.0,"hot_gas":58.5,"suction_gas":6.6,"kwh_p_heat":9780.1,"pump_speed":47.0}
+{"ts":"2026-12-28 07:05","dm":-216.0,"return_line_eb101":25.2}
