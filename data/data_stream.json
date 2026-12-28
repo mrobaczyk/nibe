@@ -85430,3 +85430,4 @@
 {"ts":"2026-12-28 19:20","out_avg":5.0,"dm":-66.0,"supply_line_eb101":22.6,"hot_gas":29.2,"liquid_line":13.2,"suction_gas":19.9}
 {"ts":"2026-12-28 19:25","dm":-74.0,"return_line_eb101":22.4,"liquid_line":13.3}
 {"ts":"2026-12-28 19:30","dm":-81.0,"liquid_line":12.9,"suction_gas":19.4}
+{"ts":"2026-12-28 19:35","dm":-89.0,"liquid_line":12.0}
