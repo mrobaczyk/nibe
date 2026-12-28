@@ -85437,3 +85437,4 @@
 {"ts":"2026-12-28 19:55","dm":-122.0,"liquid_line":11.0}
 {"ts":"2026-12-28 20:00","dm":-130.0,"liquid_line":10.7,"suction_gas":18.4,"high_pressure":10.0}
 {"ts":"2026-12-28 20:05","dm":-139.0,"liquid_line":10.2}
+{"ts":"2026-12-28 20:10","outdoor":6.2,"dm":-148.0,"liquid_line":10.3,"suction_gas":17.9}
