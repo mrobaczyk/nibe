@@ -85397,3 +85397,4 @@
 {"ts":"2026-12-28 16:35","dm":-70.0,"supply_line_eb101":29.3,"kwh_p_heat":9801.1,"evap":3.0,"pump_speed":33.0}
 {"ts":"2026-12-28 16:40","supply_line":29.0,"return_line":25.0,"bt25_temp":24.9,"dm":-64.0,"return_line_eb101":25.1}
 {"ts":"2026-12-28 16:45","dm":-59.0,"liquid_line":25.5,"op_time_total":2809.0}
+{"ts":"2026-12-28 16:50","dm":-54.0,"kwh_p_heat":9801.6,"low_pressure":6.8}
