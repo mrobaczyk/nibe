@@ -85740,3 +85740,4 @@
 {"ts":"2026-12-29 21:25","cwu_load":28.2,"dm":-78.0,"liquid_line":7.9}
 {"ts":"2026-12-29 21:30","cwu_upper":44.1,"cwu_load":25.7,"dm":-82.0,"return_line_eb101":21.9,"liquid_line":8.4}
 {"ts":"2026-12-29 21:35","cwu_load":22.2,"dm":-87.0,"return_line_eb101":22.4,"supply_line_eb101":22.5}
+{"ts":"2026-12-29 21:40","cwu_load":20.7,"dm":-91.0,"return_line_eb101":22.3,"supply_line_eb101":22.0,"liquid_line":8.0}
