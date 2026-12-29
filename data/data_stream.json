@@ -85505,3 +85505,4 @@
 {"ts":"2026-12-29 01:45","dm":-185.0,"supply_line_eb101":28.4,"liquid_line":25.7,"kwh_p_heat":9818.1,"evap":0.7,"pump_speed":33.0}
 {"ts":"2026-12-29 01:50","dm":-183.0,"supply_line_eb101":28.9,"liquid_line":26.2,"evap":0.6}
 {"ts":"2026-12-29 01:55","cwu_upper":39.1,"dm":-181.0,"liquid_line":25.7,"evap":1.1}
+{"ts":"2026-12-29 02:00","dm":-179.0,"return_line_eb101":24.9,"kwh_p_heat":9818.6,"evap":1.6}
