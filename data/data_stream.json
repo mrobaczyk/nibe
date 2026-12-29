@@ -85735,3 +85735,4 @@
 {"ts":"2026-12-29 21:00","dm":-54.0,"supply_line_eb101":22.5,"liquid_line":8.4}
 {"ts":"2026-12-29 21:05","dm":-58.0,"liquid_line":8.8}
 {"ts":"2026-12-29 21:10","dm":-63.0,"supply_line_eb101":22.0,"liquid_line":8.3,"suction_gas":16.6}
+{"ts":"2026-12-29 21:15","cwu_load":39.7,"dm":-68.0,"hot_gas":26.7,"liquid_line":8.2}
