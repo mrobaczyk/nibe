@@ -85715,3 +85715,4 @@
 {"ts":"2026-12-29 19:20","dm":7.0,"hot_gas":28.2}
 {"ts":"2026-12-29 19:25","cwu_load":41.7,"dm":6.0,"liquid_line":11.8}
 {"ts":"2026-12-29 19:30","cwu_load":41.2,"dm":4.0,"return_line_eb101":22.4,"supply_line_eb101":22.5,"liquid_line":11.2,"suction_gas":18.7}
+{"ts":"2026-12-29 19:35","cwu_load":40.7,"dm":2.0,"liquid_line":11.3,"suction_gas":18.1}
