@@ -85523,3 +85523,4 @@
 {"ts":"2026-12-29 03:15","supply_line":27.5,"supply_line_eb101":28.2,"hot_gas":47.8,"liquid_line":24.8,"evap":2.4,"pump_speed":35.0}
 {"ts":"2026-12-29 03:20","dm":-150.0,"hot_gas":50.0,"liquid_line":25.8,"kwh_p_heat":9822.1,"pump_speed":33.0}
 {"ts":"2026-12-29 03:25","dm":-149.0,"supply_line_eb101":28.7,"hot_gas":51.5,"suction_gas":8.9,"op_time_total":2817.0,"pump_speed":31.0}
+{"ts":"2026-12-29 03:31","supply_line":28.0,"cwu_upper":38.1,"dm":-147.0,"hot_gas":52.6,"kwh_p_heat":9822.6,"evap":1.9}
