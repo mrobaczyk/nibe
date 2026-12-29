@@ -85730,3 +85730,4 @@
 {"ts":"2026-12-29 20:35","return_line":22.0,"dm":-32.0,"supply_line_eb101":22.0,"liquid_line":8.8}
 {"ts":"2026-12-29 20:40","dm":-36.0,"return_line_eb101":21.9,"supply_line_eb101":22.5}
 {"ts":"2026-12-29 20:45","cwu_upper":44.6,"bt25_temp":21.9,"dm":-41.0,"return_line_eb101":22.4,"liquid_line":8.9}
+{"ts":"2026-12-29 20:50","dm":-45.0,"return_line_eb101":22.5}
