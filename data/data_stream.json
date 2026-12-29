@@ -85754,3 +85754,4 @@
 {"ts":"2026-12-29 22:35","cwu_upper":42.1,"dm":-158.0,"supply_line_eb101":21.7,"liquid_line":7.4,"suction_gas":15.6}
 {"ts":"2026-12-29 22:40","dm":-164.0,"return_line_eb101":21.9,"supply_line_eb101":21.8,"hot_gas":25.2,"liquid_line":7.5}
 {"ts":"2026-12-29 22:45","bt25_temp":21.4,"dm":-171.0,"liquid_line":7.4}
+{"ts":"2026-12-29 22:50","dm":-178.0,"liquid_line":7.8}
