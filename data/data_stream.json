@@ -85601,3 +85601,4 @@
 {"ts":"2026-12-29 09:50","cwu_load":42.2,"dm":-85.0,"liquid_line":12.3,"suction_gas":18.9}
 {"ts":"2026-12-29 09:55","cwu_load":41.7,"dm":-94.0,"liquid_line":11.9}
 {"ts":"2026-12-29 10:00","cwu_upper":45.1,"dm":-103.0,"liquid_line":11.4}
+{"ts":"2026-12-29 10:05","dm":-112.0,"hot_gas":28.2,"liquid_line":11.2,"suction_gas":18.4}
