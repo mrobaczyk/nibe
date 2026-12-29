@@ -85707,3 +85707,4 @@
 {"ts":"2026-12-29 18:40","dm":11.0,"return_line_eb101":22.9,"supply_line_eb101":23.0,"liquid_line":16.4,"suction_gas":20.2,"high_pressure":11.7}
 {"ts":"2026-12-29 18:45","out_avg":5.8,"liquid_line":15.4}
 {"ts":"2026-12-29 18:50","liquid_line":15.0,"suction_gas":19.7}
+{"ts":"2026-12-29 18:55","supply_line":22.7,"cwu_upper":45.6,"room":23.0,"hot_gas":29.2,"liquid_line":14.0}
