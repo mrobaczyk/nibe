@@ -86001,3 +86001,4 @@
 {"ts":"2026-12-30 19:10","cwu_upper":45.1,"cwu_load":19.7,"dm":-57.0,"return_line_eb101":21.8,"liquid_line":11.0}
 {"ts":"2026-12-30 19:15","cwu_upper":44.1,"cwu_load":18.7,"dm":-63.0,"return_line_eb101":21.7,"supply_line_eb101":21.9,"liquid_line":10.8}
 {"ts":"2026-12-30 19:20","supply_line":21.4,"cwu_upper":43.1,"cwu_load":17.7,"dm":-68.0,"return_line_eb101":21.9}
+{"ts":"2026-12-30 19:25","cwu_upper":42.6,"dm":-74.0,"liquid_line":10.7}
