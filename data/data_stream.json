@@ -85882,3 +85882,4 @@
 {"ts":"2026-12-30 09:15","dm":-159.0,"liquid_line":9.4,"suction_gas":17.4}
 {"ts":"2026-12-30 09:20"}
 {"ts":"2026-12-30 09:25","dm":-166.0,"return_line_eb101":21.1,"supply_line_eb101":21.8}
+{"ts":"2026-12-30 09:30","outdoor":6.2,"dm":-181.0,"return_line_eb101":21.2,"supply_line_eb101":21.4,"pump_speed":63.0,"priority":30.0}
