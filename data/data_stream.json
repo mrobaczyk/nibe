@@ -86011,3 +86011,4 @@
 {"ts":"2026-12-30 20:00","cwu_upper":35.1,"dm":-117.0,"supply_line_eb101":21.9,"hot_gas":27.2}
 {"ts":"2026-12-30 20:05","cwu_upper":34.6,"dm":-124.0,"supply_line_eb101":21.3,"liquid_line":9.6}
 {"ts":"2026-12-30 20:10","outdoor":6.2,"room":21.9,"dm":-130.0,"supply_line_eb101":21.7,"liquid_line":9.5}
+{"ts":"2026-12-30 20:15","cwu_upper":34.1,"dm":-137.0,"supply_line_eb101":21.6}
