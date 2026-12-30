@@ -85817,3 +85817,4 @@
 {"ts":"2026-12-30 03:50","outdoor":5.2,"supply_line":22.4,"dm":17.0,"hot_gas":40.0,"liquid_line":21.7,"suction_gas":24.7}
 {"ts":"2026-12-30 03:55","dm":14.0,"return_line_eb101":22.3,"hot_gas":39.0,"liquid_line":21.1,"suction_gas":24.2}
 {"ts":"2026-12-30 04:01","dm":11.0,"supply_line_eb101":22.2,"hot_gas":38.0,"liquid_line":20.1,"suction_gas":23.7}
+{"ts":"2026-12-30 04:05","return_line":22.0,"dm":7.0,"liquid_line":19.6,"suction_gas":23.2,"high_pressure":13.0}
