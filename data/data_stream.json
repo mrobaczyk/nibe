@@ -86033,3 +86033,4 @@
 {"ts":"2026-12-30 21:30","supply_line":26.9,"dm":-195.0,"return_line_eb101":23.6,"hot_gas":51.5,"compressor_hz":26.0}
 {"ts":"2026-12-30 21:35","dm":-193.0,"return_line_eb101":23.1,"supply_line_eb101":27.8,"hot_gas":52.1,"kwh_p_heat":9883.6,"evap":-0.4,"pump_speed":33.0}
 {"ts":"2026-12-30 21:40","cwu_upper":31.1,"room":22.4,"dm":-191.0,"return_line_eb101":23.6,"compressor_hz":25.0}
+{"ts":"2026-12-30 21:45","room":21.9,"dm":-188.0,"liquid_line":24.5,"kwh_p_heat":9884.1,"pump_speed":30.0}
