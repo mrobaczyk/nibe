@@ -85988,3 +85988,4 @@
 {"ts":"2026-12-30 18:05","supply_line":21.9,"dm":7.0,"liquid_line":14.8}
 {"ts":"2026-12-30 18:10","dm":3.0,"return_line_eb101":22.4,"liquid_line":14.1}
 {"ts":"2026-12-30 18:15","dm":-1.0,"return_line_eb101":22.0,"hot_gas":29.2,"liquid_line":13.6}
+{"ts":"2026-12-30 18:20","dm":-6.0,"liquid_line":13.1}
