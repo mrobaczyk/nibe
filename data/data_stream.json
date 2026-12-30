@@ -85923,3 +85923,4 @@
 {"ts":"2026-12-30 12:40","cwu_load":33.2,"dm":-41.0}
 {"ts":"2026-12-30 12:45","dm":-34.0,"evap":3.0}
 {"ts":"2026-12-30 12:50","dm":-26.0,"return_line_eb101":24.4,"kwh_p_heat":9875.6,"evap":3.3}
+{"ts":"2026-12-30 12:55","supply_line":23.6,"return_line":24.0,"bt25_temp":23.9,"dm":-18.0,"supply_line_eb101":29.2,"hot_gas":44.7,"liquid_line":28.2,"suction_gas":8.9,"starts":2747.0,"evap":5.0,"pump_speed":45.0,"high_pressure":16.7,"low_pressure":7.8,"compressor_hz":40.0}
