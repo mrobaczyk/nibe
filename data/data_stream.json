@@ -86209,3 +86209,4 @@
 {"ts":"2026-12-31 12:10","dm":-161.0,"liquid_line":10.9,"high_pressure":10.0}
 {"ts":"2026-12-31 12:15","dm":-168.0,"supply_line_eb101":21.1,"liquid_line":11.5}
 {"ts":"2026-12-31 12:20","outdoor":8.2,"dm":-174.0,"return_line_eb101":21.6,"supply_line_eb101":21.6,"liquid_line":11.0,"evap":8.4}
+{"ts":"2026-12-31 12:25","supply_line":21.1,"dm":-180.0,"return_line_eb101":21.1,"supply_line_eb101":21.9,"hot_gas":29.7,"liquid_line":19.8,"starts":2754.0,"evap":7.1,"pump_speed":64.0,"high_pressure":15.0,"low_pressure":7.7,"compressor_hz":36.0,"priority":30.0}
