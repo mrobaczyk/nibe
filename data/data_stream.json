@@ -86208,3 +86208,4 @@
 {"ts":"2026-12-31 12:05","cwu_load":27.7,"dm":-154.0,"supply_line_eb101":21.6,"liquid_line":11.0}
 {"ts":"2026-12-31 12:10","dm":-161.0,"liquid_line":10.9,"high_pressure":10.0}
 {"ts":"2026-12-31 12:15","dm":-168.0,"supply_line_eb101":21.1,"liquid_line":11.5}
+{"ts":"2026-12-31 12:20","outdoor":8.2,"dm":-174.0,"return_line_eb101":21.6,"supply_line_eb101":21.6,"liquid_line":11.0,"evap":8.4}
