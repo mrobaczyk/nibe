@@ -86197,3 +86197,4 @@
 {"ts":"2026-12-31 11:10","cwu_load":34.2,"dm":-82.0,"supply_line_eb101":21.9,"liquid_line":13.4,"suction_gas":20.6}
 {"ts":"2026-12-31 11:15","cwu_load":31.7,"dm":-88.0,"return_line_eb101":21.3,"liquid_line":13.0}
 {"ts":"2026-12-31 11:20","cwu_load":29.7,"dm":-95.0,"supply_line_eb101":21.8,"liquid_line":12.6,"evap":7.4}
+{"ts":"2026-12-31 11:25","dm":-101.0,"supply_line_eb101":21.7,"hot_gas":30.2,"liquid_line":12.5,"suction_gas":20.1}
