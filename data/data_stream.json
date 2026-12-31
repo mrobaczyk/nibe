@@ -86307,3 +86307,4 @@
 {"ts":"2026-12-31 20:20","dm":-115.0,"supply_line_eb101":21.4,"hot_gas":27.2}
 {"ts":"2026-12-31 20:25","dm":-122.0,"return_line_eb101":21.7,"liquid_line":9.3}
 {"ts":"2026-12-31 20:30","dm":-129.0,"return_line_eb101":21.1,"supply_line_eb101":21.9,"liquid_line":9.7}
+{"ts":"2026-12-31 20:35","dm":-136.0,"supply_line_eb101":21.7,"liquid_line":9.1}
