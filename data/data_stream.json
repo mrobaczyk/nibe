@@ -86286,3 +86286,4 @@
 {"ts":"2026-12-31 18:35","dm":20.0}
 {"ts":"2026-12-31 18:40","return_line":21.5,"dm":14.0,"liquid_line":13.6}
 {"ts":"2026-12-31 18:45","cwu_upper":49.6,"cwu_load":44.7,"dm":9.0,"return_line_eb101":21.7}
+{"ts":"2026-12-31 18:50","bt25_temp":21.4,"dm":3.0,"return_line_eb101":21.5,"supply_line_eb101":22.1,"hot_gas":29.2,"liquid_line":13.0}
