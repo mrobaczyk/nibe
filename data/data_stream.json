@@ -86109,3 +86109,4 @@
 {"ts":"2026-12-31 03:50","dm":-79.0,"supply_line_eb101":21.9,"hot_gas":30.2,"liquid_line":14.2,"suction_gas":20.2,"high_pressure":11.0}
 {"ts":"2026-12-31 03:55","dm":-86.0,"return_line_eb101":21.8,"liquid_line":14.1}
 {"ts":"2026-12-31 04:00","dm":-92.0,"return_line_eb101":21.7,"supply_line_eb101":21.8,"liquid_line":13.6}
+{"ts":"2026-12-31 04:05","dm":-99.0,"supply_line_eb101":21.9,"liquid_line":13.1,"suction_gas":19.7}
