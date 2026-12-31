@@ -86180,3 +86180,4 @@
 {"ts":"2026-12-31 09:45","cwu_upper":42.6,"dm":10.0,"supply_line_eb101":22.4,"hot_gas":41.0,"liquid_line":21.3}
 {"ts":"2026-12-31 09:50","dm":7.0,"return_line_eb101":22.4,"hot_gas":39.0}
 {"ts":"2026-12-31 09:55","return_line":22.0,"bt25_temp":21.9,"dm":4.0,"hot_gas":38.0,"suction_gas":24.1}
+{"ts":"2026-12-31 10:00","supply_line":22.1,"dm":0.0,"return_line_eb101":22.0,"supply_line_eb101":21.9,"liquid_line":19.8,"suction_gas":23.6}
