@@ -86456,3 +86456,4 @@
 {"ts":"2027-01-01 08:45","dm":-2.0,"return_line_eb101":22.4,"hot_gas":30.2,"liquid_line":17.1,"low_pressure":7.0}
 {"ts":"2027-01-01 08:50","cwu_upper":45.6,"dm":-6.0,"liquid_line":16.6,"suction_gas":19.7,"evap":3.7}
 {"ts":"2027-01-01 08:55","outdoor":4.2,"cwu_load":36.2,"dm":-11.0,"liquid_line":15.7,"high_pressure":11.2}
+{"ts":"2027-01-01 09:00","dm":-16.0,"liquid_line":14.2}
