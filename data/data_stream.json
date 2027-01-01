@@ -86401,3 +86401,4 @@
 {"ts":"2027-01-01 04:10","dm":-118.0,"return_line_eb101":22.0,"liquid_line":8.9}
 {"ts":"2027-01-01 04:15","return_line":21.5,"dm":-126.0,"supply_line_eb101":22.2,"liquid_line":9.1}
 {"ts":"2027-01-01 04:20","bt25_temp":21.4,"dm":-143.0,"return_line_eb101":21.9,"supply_line_eb101":21.7,"liquid_line":8.7,"suction_gas":16.5}
+{"ts":"2027-01-01 04:25"}
