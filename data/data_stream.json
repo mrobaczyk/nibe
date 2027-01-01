@@ -86362,3 +86362,4 @@
 {"ts":"2027-01-01 00:55","cwu_upper":43.1,"out_avg":6.1,"dm":-57.0,"suction_gas":5.9}
 {"ts":"2027-01-01 01:00","dm":-52.0,"liquid_line":25.2,"kwh_p_heat":9923.6,"pump_speed":44.0,"compressor_hz":34.0}
 {"ts":"2027-01-01 01:05","dm":-46.0,"evap":-4.1}
+{"ts":"2027-01-01 01:10","cwu_load":35.2,"bt25_temp":24.4,"dm":-41.0,"hot_gas":58.0,"suction_gas":5.4,"kwh_p_heat":9924.1}
