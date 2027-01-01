@@ -86554,3 +86554,4 @@
 {"ts":"2027-01-01 16:55","outdoor":3.2,"dm":-43.0,"liquid_line":17.5}
 {"ts":"2027-01-01 17:00","dm":-50.0,"hot_gas":36.0,"liquid_line":17.0,"suction_gas":21.9}
 {"ts":"2027-01-01 17:05","cwu_load":44.7,"dm":-58.0,"return_line_eb101":22.2,"hot_gas":34.4,"liquid_line":16.5,"suction_gas":21.4}
+{"ts":"2027-01-01 17:10","cwu_upper":47.1,"dm":-65.0,"return_line_eb101":21.7,"liquid_line":16.0,"suction_gas":20.9}
