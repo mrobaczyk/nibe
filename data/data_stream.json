@@ -86479,3 +86479,4 @@
 {"ts":"2027-01-01 10:40","dm":-153.0,"return_line_eb101":21.9}
 {"ts":"2027-01-01 10:45","dm":-162.0,"return_line_eb101":21.5,"supply_line_eb101":21.9,"liquid_line":9.6}
 {"ts":"2027-01-01 10:50","cwu_upper":44.1,"dm":-170.0,"liquid_line":9.4,"suction_gas":17.1}
+{"ts":"2027-01-01 10:55","dm":-178.0,"liquid_line":9.0,"evap":5.2}
