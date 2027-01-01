@@ -86625,3 +86625,4 @@
 {"ts":"2027-01-01 22:50","dm":-10.0,"hot_gas":30.2,"liquid_line":13.6}
 {"ts":"2027-01-01 22:55","dm":-16.0,"supply_line_eb101":22.2,"liquid_line":13.0,"suction_gas":17.9}
 {"ts":"2027-01-01 23:00","dm":-23.0,"return_line_eb101":22.0,"supply_line_eb101":22.7,"liquid_line":12.5}
+{"ts":"2027-01-01 23:05","return_line":22.0,"dm":-30.0,"supply_line_eb101":22.2,"liquid_line":12.4,"high_pressure":10.3}
