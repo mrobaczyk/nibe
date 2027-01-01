@@ -86590,3 +86590,4 @@
 {"ts":"2027-01-01 19:55","bt25_temp":24.4,"dm":-174.0,"return_line_eb101":25.0,"hot_gas":60.0,"suction_gas":5.4}
 {"ts":"2027-01-01 20:01","return_line":24.5,"dm":-169.0,"hot_gas":60.6,"liquid_line":24.5,"kwh_p_heat":9953.1,"evap":-4.9,"high_pressure":17.4}
 {"ts":"2027-01-01 20:05","dm":-163.0,"pump_speed":55.0}
+{"ts":"2027-01-01 20:10","dm":-157.0,"kwh_p_heat":9953.6}
