@@ -86387,3 +86387,4 @@
 {"ts":"2027-01-01 03:00","return_line":22.0,"dm":-25.0,"liquid_line":13.4,"suction_gas":18.5,"high_pressure":10.7}
 {"ts":"2027-01-01 03:05","outdoor":3.7,"bt25_temp":21.9,"dm":-31.0,"evap":3.6}
 {"ts":"2027-01-01 03:10","dm":-37.0,"liquid_line":12.4,"suction_gas":18.0}
+{"ts":"2027-01-01 03:15","dm":-44.0,"return_line_eb101":22.0,"liquid_line":12.0}
