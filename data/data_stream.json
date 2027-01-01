@@ -86351,3 +86351,4 @@
 {"ts":"2027-01-01 00:00","cwu_upper":44.1,"cwu_load":36.2,"dm":-114.0,"liquid_line":24.2,"kwh_p_heat":9920.6}
 {"ts":"2027-01-01 00:05","dm":-109.0,"compressor_hz":32.0}
 {"ts":"2027-01-01 00:10","supply_line":27.9,"cwu_load":35.7,"dm":-105.0,"return_line_eb101":24.5,"hot_gas":56.3,"kwh_p_heat":9921.1}
+{"ts":"2027-01-01 00:15","cwu_upper":43.6,"dm":-100.0,"suction_gas":6.4,"op_time_total":2857.0}
