@@ -86744,3 +86744,4 @@
 {"ts":"2027-01-02 08:45","liquid_line":23.4,"op_time_total":2875.0,"evap":-0.5}
 {"ts":"2027-01-02 08:50","supply_line":27.0,"dm":-201.0,"return_line_eb101":23.8,"hot_gas":53.1,"kwh_p_heat":9975.6,"evap":-2.0,"compressor_hz":30.0}
 {"ts":"2027-01-02 08:55","dm":-199.0,"supply_line_eb101":27.8,"hot_gas":54.1,"evap":-2.3}
+{"ts":"2027-01-02 09:00","cwu_upper":45.6,"cwu_load":42.7,"dm":-197.0,"kwh_p_heat":9976.1}
