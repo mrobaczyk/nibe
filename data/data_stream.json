@@ -86733,3 +86733,4 @@
 {"ts":"2027-01-02 07:50","dm":-145.0,"suction_gas":19.3}
 {"ts":"2027-01-02 07:55","dm":-153.0,"supply_line_eb101":22.0,"hot_gas":30.2,"liquid_line":10.8}
 {"ts":"2027-01-02 08:00","dm":-162.0,"supply_line_eb101":22.1,"liquid_line":10.3,"suction_gas":18.8}
+{"ts":"2027-01-02 08:05","cwu_upper":46.1,"dm":-170.0,"return_line_eb101":21.8,"supply_line_eb101":21.5}
