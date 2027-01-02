@@ -86779,3 +86779,4 @@
 {"ts":"2027-01-02 11:40","dm":-80.0,"evap":-5.1,"compressor_hz":37.0}
 {"ts":"2027-01-02 11:45","dm":-74.0,"hot_gas":58.5,"liquid_line":24.7,"suction_gas":4.6,"op_time_total":2878.0,"kwh_p_heat":9984.6,"pump_speed":47.0}
 {"ts":"2027-01-02 11:50","cwu_load":39.2,"dm":-67.0,"suction_gas":3.1,"evap":-6.1,"low_pressure":5.4}
+{"ts":"2027-01-02 11:55","dm":-60.0,"liquid_line":25.7,"suction_gas":2.8,"kwh_p_heat":9985.1,"evap":-8.6,"pump_speed":45.0}
