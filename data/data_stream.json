@@ -86642,3 +86642,4 @@
 {"ts":"2027-01-02 00:15","bt25_temp":21.4,"dm":-143.0,"return_line_eb101":21.9,"suction_gas":15.4}
 {"ts":"2027-01-02 00:20","supply_line":21.5,"dm":-153.0,"liquid_line":7.5}
 {"ts":"2027-01-02 00:25","cwu_upper":43.1,"dm":-162.0,"return_line_eb101":22.0}
+{"ts":"2027-01-02 00:30","dm":-172.0,"return_line_eb101":21.9,"hot_gas":26.2,"liquid_line":6.9}
